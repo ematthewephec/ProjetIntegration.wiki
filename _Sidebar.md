@@ -7,4 +7,8 @@
 
 # Users Stories
 
+* [Users Stories](https://github.com/ematthewephec/ProjetIntegration/wiki/Users-Stories)
+
 # Technologies
+
+* 
