@@ -1,1 +1,1 @@
-Présentation du client
+Les utilisateurs visés par cette application sont les personnes ayant un problème avec leur ordinateur.
