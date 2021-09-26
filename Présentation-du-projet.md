@@ -1,3 +1,4 @@
+# Description textuelle du projet 
 
 Notre application consiste en la création d'un site internet destiné aux personnes ayant un problème quelconque avec leurs ordinateurs et permettant à ces derniers de faire une expertise de leurs potentiel problèmes.
 
