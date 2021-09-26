@@ -2,7 +2,7 @@
 
 Les utilisateurs visés par cette application sont les personnes ayant un problème avec leur ordinateur.
 
-# Utilisateur cible 
+# Utilisateurs cibles (faire un tableau de type) d'utilisateur)
 
 jeune 
 
