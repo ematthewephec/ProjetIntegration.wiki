@@ -4,7 +4,7 @@
 * [Présentation du projet](https://github.com/ematthewephec/ProjetIntegration/wiki/Pr%C3%A9sentation-du-projet)
 * [Présentation du client](https://github.com/ematthewephec/ProjetIntegration/wiki/Pr%C3%A9sentation-du-client)
 * [Maquettes](https://github.com/ematthewephec/ProjetIntegration/wiki/Maquettes)
-
+* [Projet intégration](https://github.com/ematthewephec/ProjetIntegration/wiki/Maquettes)
 # Users Stories
 
 * [Users Stories](https://github.com/ematthewephec/ProjetIntegration/wiki/Users-Stories)
