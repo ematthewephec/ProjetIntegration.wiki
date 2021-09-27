@@ -1,8 +1,5 @@
 # Liens
 
-
-* [Projet d'intégration](https://github.com/ematthewephec/ProjetIntegration/wiki/Project-d'int%C3%A9gration)
-
 # Projet
 
 * [Présentation du projet](https://github.com/ematthewephec/ProjetIntegration/wiki/Pr%C3%A9sentation-du-projet)
