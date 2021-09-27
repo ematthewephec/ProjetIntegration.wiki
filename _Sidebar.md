@@ -33,6 +33,11 @@
 
 # Architecture / Schémas
 
+* [Choix du Linter](https://github.com/ematthewephec/ProjetIntegration/wiki/Choix-du-Linter)
+* [Explication Backend](https://github.com/ematthewephec/ProjetIntegration/wiki/Explication-Backend)
+* [Explication DB](https://github.com/ematthewephec/ProjetIntegration/wiki/Explication-DB)
+* [Explication Electronique](https://github.com/ematthewephec/ProjetIntegration/wiki/Explication-%C3%A9lectronique)
+
 # Testing
 
 * [Tests unitaire](https://github.com/ematthewephec/ProjetIntegration/wiki/Test-unitaire)
