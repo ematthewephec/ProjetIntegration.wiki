@@ -58,6 +58,11 @@
 
 # Résumés personnels
 
+* [Matthew](https://github.com/ematthewephec/ProjetIntegration/wiki/Matthew)
+* [Gabrielle](https://github.com/ematthewephec/ProjetIntegration/wiki/Gabrielle)
+* [Louis](https://github.com/ematthewephec/ProjetIntegration/wiki/Louis)
+* [François](https://github.com/ematthewephec/ProjetIntegration/wiki/Fran%C3%A7ois)
+
 # Ressoures
 
 * [Sources](https://github.com/ematthewephec/ProjetIntegration/wiki/Sources)
