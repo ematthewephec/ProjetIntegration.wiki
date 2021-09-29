@@ -18,7 +18,8 @@
 # Backlog
 
 * [Users Stories](https://github.com/ematthewephec/ProjetIntegration/wiki/Users-Stories)
-* [Description US](https://github.com/ematthewephec/ProjetIntegration/wiki/Desciptions-des-users-stories)
+* [Description US](https://trello.com/b/EUHt6Wjj/projet-int%C3%A9gration)
+
 
 # Intégration
 
