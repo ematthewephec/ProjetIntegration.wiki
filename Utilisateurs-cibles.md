@@ -1,1 +1,1 @@
-Utilisateurs cibles
+le monitoring est dédié seulement aux entreprises et a une seule personne par prototype. le prototype accompagnera souvent l'ordinateur de l'utilisateur. Ces utilisateurs sont des utilisateurs de logiciels qui demande beaucoup de ressources. 
