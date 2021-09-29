@@ -1,11 +1,4 @@
 # Description textuelle du client
 
-Les utilisateurs visés par cette application sont les personnes ayant un problème avec leur ordinateur.
-
-# Utilisateurs cibles (faire un tableau de type) d'utilisateur)
-
-jeune 
-
-# Résumé des réunions (date, durée, note de la réunion)
-
+une futur PME orienté Communication, marketing,audiovisuel. qui aurait besoin d'un monitoring transportable du au télétravail. la futur PME est représenté par Ryan Everard . Le client aimerait éventuellement diversifier ses activités donc avec un site de e-commerce.
  
