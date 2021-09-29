@@ -20,6 +20,7 @@
 * [Users Stories](https://github.com/ematthewephec/ProjetIntegration/wiki/Users-Stories)
 * [Description US](https://trello.com/b/EUHt6Wjj/projet-int%C3%A9gration)
 * [Users Stories personnelles](https://github.com/ematthewephec/ProjetIntegration/wiki/Users-Stories-personnelles)
+* [Tâches techniques](https://github.com/ematthewephec/ProjetIntegration/wiki/T%C3%A2ches-technique)
 
 # Intégration
 
