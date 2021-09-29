@@ -6,4 +6,4 @@ D'un côté `Graphite`, qui permet de stocker nos données dans une base de donn
 
 Cependant, aucun d'entre nous ne connais ou n'a déjà utilisé cette outil donc cela risque d'être complexe et fastidieux à comprendre et mettre en place.
 
-C'est pour cela que nous avons trouvé une alternative qui est `InfluxDB`, 
+C'est pour cela que nous avons trouvé une alternative qui est `InfluxDB`, qui est également un système de gestion de base de données orientée séries temporelles. Il est très souvent utilisé car il est extrêmement rapide en écriture.
