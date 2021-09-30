@@ -27,7 +27,7 @@ Lorsque l'application est lancée sur l'ordinateur de l'utilisateur, cela envois
 
     Une fois le flag levé et les données enregistrées dans des variables, cela va appelé une fonction qui va afficher les données sur l'écran LCD via la librairie 'LiquidCrystal' ([lien](https://www.arduino.cc/en/Reference/LiquidCrystal)).
 
-### **Maquettes**
+### **Maquette**
 
 ![Shéma us2](https://github.com/ematthewephec/ProjetIntegration/blob/main/photos/us2_schema.png)
 
