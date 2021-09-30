@@ -9,7 +9,7 @@
 - **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
 <dl>
-  <dt>Definition list</dt>
+  <dt>Description</dt>
   <dd>Is something people use sometimes.</dd>
 
 </dl>
