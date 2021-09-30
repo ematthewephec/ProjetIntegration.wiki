@@ -6,13 +6,14 @@
 
 ## Importance : Faible
 
-#### **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
+- **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
-- Description : 
-dejhzehze
+<dl>
+  <dt> Description </dt>
+  <dd>Dejhbhjezbjhz dejhzehze</dd>
+</dl>
 
-
-#### **US- 2** : `Affichage sur un écran externe`: En tant qu'utilisateur je souhaite pouvoir voir les resources les plus important de mon pc (RAM, CPU, état du réseau).
+- **US- 2** : `Affichage sur un écran externe`: En tant qu'utilisateur je souhaite pouvoir voir les resources les plus important de mon pc (RAM, CPU, état du réseau).
 
 <dl>
   <dt> Description </dt>
