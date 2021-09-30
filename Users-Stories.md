@@ -6,11 +6,15 @@
 
 ## Importance : Faible
 
-- **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
-<details>
+<dl>
+  <dt> - **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques … </dt>
+  <dd>Is something people use sometimes.</dd>
 
-</details>
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
+
 
 - **US- 2** : `Affichage sur un écran externe`: En tant qu'utilisateur je souhaite pouvoir voir les resources les plus important de mon pc (RAM, CPU, état du réseau).
 
