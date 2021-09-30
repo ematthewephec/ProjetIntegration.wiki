@@ -44,6 +44,4 @@
 
 - **US- 12** : `Contact`: En tant que client je souhaite que le site web possède un onglet contact afin de pouvoir poser d'éventuelle questions.
 
-***
-
 
