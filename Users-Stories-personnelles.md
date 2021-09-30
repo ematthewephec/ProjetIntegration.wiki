@@ -53,5 +53,5 @@ Dans notre cas le bouton incrémente un chiffre qui sera au maximum le numéro d
 - **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possèdent un connectivité USB.
 
 ***
-Description:
+## Description
 L'utilisateur doit pouvoir stocker l'appareil dans son sac et le transporter dans n'importe quel lieu sans difficulté. Aussi, il doit pouvoir connecter cet appareil aux différents ordinateurs par une connection USB. Dès que l'appareil soit connecté, l'ordinateur doit lui détecter, et quand le connexion est reussi, l'écran de l'appareil doit s'allumer et commence d'imprimer d'information qu'il reçoit.
