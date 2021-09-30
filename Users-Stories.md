@@ -28,7 +28,7 @@
 
 - **US- 10** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation.
 
-- **US- 11** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation.  
+- **US- 11** : `Speed test`: En tant que utilisateur je souhaite pouvoir effectuer un speed test à l’aide de application et du site web
 
 ## Importance : Moyenne
 
