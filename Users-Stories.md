@@ -1,6 +1,6 @@
 - **US- 1** : `affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
-- **US- 2** : ``:
+- **US- 2** : `affichage sur un écran externe`: En tant qu'utilisateur je souhaite pouvoir voir les resources les plus important de mon pc (RAM, CPU, état du réseau).
 
 - **US- 3** : ``:
 
@@ -18,8 +18,7 @@
 
 - **US- 10** : ``:
 
-1. En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que la version de l'OS, le stockage
-2. En tant qu'utilisateur je souhaite pourvoir voir les informations sur l'utilisations de mon processeur, ram ainsi qu'un speed test sur un écran annexe à mon moniteur principal.
+2.
 3. En tant qu'utilisateur je souhaite pouvoir modifier l'information affichée à l'écran à l'aide de bouton poussoir.
 4. En tant qu'utilisateur je souhaite pouvoir analyser des graphiques de mes précédentes utilisations.
 5. En tant que utilisateur je souhaite que l’application possède une barre de navigation afin de simplifier la navigation. 
