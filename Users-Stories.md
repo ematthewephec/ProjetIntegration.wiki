@@ -5,6 +5,10 @@
 
 - **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
+- **US- 4** : `Rapport d’utilisation des ressources `: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
+
+- **US- 6** : `App disponible sur le site web `: En tant qu'utilisateur je souhaite pouvoir télécharger facilement et rapidement l'application via le site web.
+
 
 ## Importance : Elevée
 
@@ -16,13 +20,11 @@
 
 - **US- 11** : `Connexion `: En tant que client je souhaite pouvoir me connecter au site web afin de pouvoir .
 
-- **US- 4** : `Rapport d’utilisation des ressources `: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
 
 - **US- 3** : `Boutons poussoirs `: En tant qu'utilisateur je souhaite pouvoir modifier l'information affichée à l'écran à l'aide de boutons poussoirs.
 
 - **US- 5** : `Barre de navigation App`: En tant que utilisateur je souhaite que l’application possède une barre de navigation afin de simplifier la navigation. 
 
-- **US- 6** : `App disponible sur le site web `: En tant qu'utilisateur je souhaite pouvoir télécharger facilement et rapidement l'application via le site web.
 
 - **US- 13** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation. 
 
