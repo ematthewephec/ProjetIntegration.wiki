@@ -1,4 +1,4 @@
-- **US- 1** : ``:
+- **US- 1** : `affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
 - **US- 2** : ``:
 
