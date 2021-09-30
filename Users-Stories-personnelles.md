@@ -26,4 +26,17 @@ Lorsque l'application est lancée sur l'ordinateur de l'utilisateur, cela envois
 * **Affichage sur l'écran LCD**
 
     Une fois le flag levé et les données enregistrées dans des variables, cela va appelé une fonction qui va afficher les données sur l'écran LCD via la librairie 'LiquidCrystal' ([lien](https://www.arduino.cc/en/Reference/LiquidCrystal)).
-    
+
+
+#Everard Matthew 
+
+En tant qu'utilisateur je souhaite pouvoir modifier l'information affichée à l'écran à l'aide de bouton poussoir.
+
+
+***
+
+L'idée est d'avoir un bouton, éventuellement poussoir qui permettrait de changer facilement les informations à l'écran. Pour cela je compte intégrer cette fonction grâce au langage de programmation c.
+
+Je compte également utiliser la librairie SimpleBoutton qui permet notamment lors d'une pression sur un bouton poussoir d'enclencher une fonction
+
+Dans notre cas le bouton incrémente un chiffre qui sera au maximum le numéro de la dernière page. Ce numéro sera stocké dans une variable et pourra être réutilisé comme paramètres lors d'appel de la fonction afficher page 
