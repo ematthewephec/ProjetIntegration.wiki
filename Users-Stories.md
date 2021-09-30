@@ -10,6 +10,11 @@
 
 - **US- 7** : `Écran portable et connectivité USB`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possèdent un connectivité USB.
 
+- **US- 10** : `Inscription`: En tant que client je souhaite pouvoir m'inscrire sur le site web afin d’accéder au site.
+
+
+- **US- 11** : `Connexion `: En tant que client je souhaite pouvoir me connecter au site web afin de pouvoir .
+
 ## Importance : Moyenne
 
 - **US- 3** : `Boutons poussoirs `: En tant qu'utilisateur je souhaite pouvoir modifier l'information affichée à l'écran à l'aide de boutons poussoirs.
@@ -20,31 +25,21 @@
 
 - **US- 6** : `App disponible sur le site web `: En tant qu'utilisateur je souhaite pouvoir télécharger facilement et rapidement l'application via le site web.
 
-## Importance : Faible
-
-- **US- 8** : `Boite imprimer en 3D`: En tant que client je souhaite que l’écran soit dans un boite imprimer en 3D robuste avec le nom du produit dessus.
-
-
-***
-
-
-
-- **US- 9** : `Information sur le produit sur le site web`: En tant que client je souhaite pouvoir avoir une description du produit vendue afin d'avoir plus ample information sur celui-ci.
-
-
-- **US- 10** : `Inscription`: En tant que client je souhaite pouvoir m'inscrire sur le site web afin d’accéder au site.
-
-
-- **US- 11** : `Connexion `: En tant que client je souhaite pouvoir me connecter au site web afin de pouvoir .
-
-- **US- 12** : `Contact`: En tant que client je souhaite que le site web possède un onglet contact afin de pouvoir poser d'éventuelle questions.
-
-
 - **US- 13** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation. 
-
 
 - **US- 14** : `Responsive site web`: En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
 
 
  - **US- 15** : `Responsive App`: En tant que client je souhaite que l’App soit responsive afin qu'il soit utilisable sur tout type d'appareil.
+
+## Importance : Faible
+
+- **US- 8** : `Boite imprimer en 3D`: En tant que client je souhaite que l’écran soit dans un boite imprimer en 3D robuste avec le nom du produit dessus.
+
+- **US- 9** : `Information sur le produit sur le site web`: En tant que client je souhaite pouvoir avoir une description du produit vendue afin d'avoir plus ample information sur celui-ci.
+
+- **US- 12** : `Contact`: En tant que client je souhaite que le site web possède un onglet contact afin de pouvoir poser d'éventuelle questions.
+
+***
+
 
