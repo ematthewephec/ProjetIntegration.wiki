@@ -1,1 +1,1 @@
-Listes contraintes techniques
+le projet doit avoir un écran sur le prototype afin de lire les informations. le client souhaite un prototype qui comporte du python et cela lui permet de faire des upgrade en fonction de l'orientation de ses futurs besoins clients. Aucune autre contrainte nous a été demandé.
