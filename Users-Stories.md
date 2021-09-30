@@ -3,10 +3,11 @@
 
 - **US- 2** : `Affichage sur un écran externe`: En tant qu'utilisateur je souhaite pouvoir voir les resources les plus important de mon pc (RAM, CPU, état du réseau).
 
+- **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
+
 
 ## Importance : Elevée
 
-- **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
 - **US- 7** : `Écran portable et connectivité USB`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possèdent un connectivité USB.
 
@@ -15,11 +16,12 @@
 
 - **US- 11** : `Connexion `: En tant que client je souhaite pouvoir me connecter au site web afin de pouvoir .
 
+- **US- 4** : `Rapport d’utilisation des ressources `: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
+
 ## Importance : Moyenne
 
 - **US- 3** : `Boutons poussoirs `: En tant qu'utilisateur je souhaite pouvoir modifier l'information affichée à l'écran à l'aide de boutons poussoirs.
 
-- **US- 4** : `Rapport d’utilisation des ressources `: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
 
 - **US- 5** : `Barre de navigation App`: En tant que utilisateur je souhaite que l’application possède une barre de navigation afin de simplifier la navigation. 
 
