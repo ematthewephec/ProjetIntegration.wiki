@@ -18,16 +18,16 @@
 
 - **US- 4** : `Rapport d’utilisation des ressources `: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
 
-## Importance : Moyenne
-
 - **US- 3** : `Boutons poussoirs `: En tant qu'utilisateur je souhaite pouvoir modifier l'information affichée à l'écran à l'aide de boutons poussoirs.
-
 
 - **US- 5** : `Barre de navigation App`: En tant que utilisateur je souhaite que l’application possède une barre de navigation afin de simplifier la navigation. 
 
 - **US- 6** : `App disponible sur le site web `: En tant qu'utilisateur je souhaite pouvoir télécharger facilement et rapidement l'application via le site web.
 
 - **US- 13** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation. 
+
+## Importance : Moyenne
+
 
 - **US- 14** : `Responsive site web`: En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
 
