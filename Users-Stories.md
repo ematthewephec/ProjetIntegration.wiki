@@ -6,13 +6,11 @@
 
 ## Importance : Faible
 
+- **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
 <dl>
-  <dt> - **US- 1** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques … </dt>
-  <dd>Is something people use sometimes.</dd>
-
-  <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+  <dt> Description </dt>
+  <dd>Dejhbhjezbjhz dejhzehze</dd>
 </dl>
 
 
