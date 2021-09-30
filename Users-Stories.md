@@ -13,7 +13,7 @@
 ## Importance : Elevée
 
 
-- **US- 5** : `Écran portable et connectivité USB`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possèdent un connectivité USB.
+- **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possèdent un connectivité USB.
 
 - **US- 6** : `Inscription`: En tant que client je souhaite pouvoir m'inscrire sur le site web afin d’accéder au site.
 
