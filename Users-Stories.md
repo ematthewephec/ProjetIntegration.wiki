@@ -24,6 +24,6 @@
 
 - **US- 13** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation. 
 
-- **US- 14** : ``: En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
+- **US- 14** : `Responsive site web`: En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
 
- - **US- 15** : ``: En tant que client je souhaite que l’App soit responsive afin qu'il soit utilisable sur tout type d'appareil.
+ - **US- 15** : `Responsive App`: En tant que client je souhaite que l’App soit responsive afin qu'il soit utilisable sur tout type d'appareil.
