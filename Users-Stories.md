@@ -8,8 +8,8 @@
 7. En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possèdent un connectivité USB.
 8. En tant qu'utilisateur je souhaite que le produit soit dans un boite imprimer en 3D robuste avec le nom du produit dessus.
 9. En tant que client je souhaite pouvoir avoir une description du produit afin d'avoir plus ample information sur celui-ci.
-10. En tant que client je souhaite pouvoir me connecter au site web afin de pourvoir effectuer un achat.
-11. En tant que client je souhaite pouvoir m'inscrire sur le site web afin un potentiel achat.
+10. En tant que client je souhaite pouvoir m'inscrire sur le site web afin un potentiel achat.
+11. En tant que client je souhaite pouvoir me connecter au site web afin de pourvoir effectuer un achat.
 12. En tant que client je souhaite que le site web possède un onglet contact afin de pouvoir poser d'éventuelle questions.
 13. En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation.
 14. En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
