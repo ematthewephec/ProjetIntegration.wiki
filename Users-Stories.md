@@ -26,22 +26,24 @@
 - **US- 9** : `Barre de navigation App`: En tant que utilisateur je souhaite que l’application possède une barre de navigation afin de simplifier la navigation. 
 
 
-- **US- 10** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation. 
+- **US- 10** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation.
+
+- **US- 11** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation.  
 
 ## Importance : Moyenne
 
 
-- **US- 11** : `Responsive site web`: En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
+- **US- 12** : `Responsive site web`: En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
 
 
- - **US- 12** : `Responsive App`: En tant que client je souhaite que l’App soit responsive afin qu'il soit utilisable sur tout type d'appareil.
+ - **US- 13** : `Responsive App`: En tant que client je souhaite que l’App soit responsive afin qu'il soit utilisable sur tout type d'appareil.
 
 ## Importance : Faible
 
-- **US- 13** : `Boite imprimer en 3D`: En tant que client je souhaite que l’écran soit dans un boite imprimer en 3D robuste avec le nom du produit dessus.
+- **US- 14** : `Boite imprimer en 3D`: En tant que client je souhaite que l’écran soit dans un boite imprimer en 3D robuste avec le nom du produit dessus.
 
-- **US- 14** : `Information sur le produit sur le site web`: En tant que client je souhaite pouvoir avoir une description du produit vendue afin d'avoir plus ample information sur celui-ci.
+- **US- 15** : `Information sur le produit sur le site web`: En tant que client je souhaite pouvoir avoir une description du produit vendue afin d'avoir plus ample information sur celui-ci.
 
-- **US- 15** : `Contact`: En tant que client je souhaite que le site web possède un onglet contact afin de pouvoir poser d'éventuelle questions.
+- **US- 16** : `Contact`: En tant que client je souhaite que le site web possède un onglet contact afin de pouvoir poser d'éventuelle questions.
 
 
