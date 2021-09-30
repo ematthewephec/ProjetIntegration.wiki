@@ -40,3 +40,7 @@ L'idée est d'avoir un bouton, éventuellement poussoir qui permettrait de chang
 Je compte également utiliser la librairie SimpleBoutton qui permet notamment lors d'une pression sur un bouton poussoir d'enclencher une fonction
 
 Dans notre cas le bouton incrémente un chiffre qui sera au maximum le numéro de la dernière page. Ce numéro sera stocké dans une variable et pourra être réutilisé comme paramètres lors d'appel de la fonction afficher page 
+
+# Charlier François
+
+- **US- 3** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
