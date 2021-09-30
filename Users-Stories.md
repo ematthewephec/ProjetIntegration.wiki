@@ -30,6 +30,8 @@
 
 - **US- 11** : `Speed test`: En tant que utilisateur je souhaite pouvoir effectuer un speed test à l’aide de application et du site web
 
+- **US- 11** : `Scan network`: En tant que utilisateur je souhaite pouvoir effectuer un scan de mon réseau personnel 
+
 ## Importance : Moyenne
 
 
