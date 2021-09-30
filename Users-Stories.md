@@ -1,6 +1,22 @@
-- **US- 1** :
+- **US- 1** : ``:
 
-- **US- 1** :
+- **US- 2** : ``:
+
+- **US- 3** : ``:
+
+- **US- 4** : ``:
+
+- **US- 5** : ``:
+
+- **US- 6** : ``:
+
+- **US- 7** : ``:
+
+- **US- 8** : ``:
+
+- **US- 9** : ``:
+
+- **US- 10** : ``:
 
 1. En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que la version de l'OS, le stockage
 2. En tant qu'utilisateur je souhaite pourvoir voir les informations sur l'utilisations de mon processeur, ram ainsi qu'un speed test sur un écran annexe à mon moniteur principal.
