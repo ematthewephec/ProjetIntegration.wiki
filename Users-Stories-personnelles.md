@@ -1,6 +1,6 @@
 # Charlier François
 
-2. En tant qu'utilisateur je souhaite pourvoir voir les informations sur l'utilisations de mon processeur, ram ainsi qu'un speed test sur un écran annexe à mon moniteur principal.
+US-2 : `Affichage sur un écran externe` : En tant qu'utilisateur je souhaite pouvoir voir les resources les plus important de mon pc (RAM, CPU, état du réseau).
 
 
 ***
