@@ -5,7 +5,7 @@
 
 - **US- 2** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
-- **US- 3** : `Rapport d’utilisation des ressources `: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
+- **US- 3** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
 
 - **US- 4** : `App disponible sur le site web `: En tant qu'utilisateur je souhaite pouvoir télécharger facilement et rapidement l'application via le site web.
 
