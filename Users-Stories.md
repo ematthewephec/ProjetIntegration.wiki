@@ -14,7 +14,7 @@
 </dl>
 
 
-- **US- 2** : `Affichage sur un écran externe`: En tant qu'utilisateur je souhaite pouvoir voir les resources les plus important de mon pc (RAM, CPU, état du réseau).
+#### **US- 2** : `Affichage sur un écran externe`: En tant qu'utilisateur je souhaite pouvoir voir les resources les plus important de mon pc (RAM, CPU, état du réseau).
 
 <dl>
   <dt> Description </dt>
