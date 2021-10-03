@@ -1,7 +1,9 @@
 
 ## Importance : Très élevée
 
-- **US- 1** : `Affichage sur un écran externe (Francois)`: En tant qu'utilisateur je souhaite pouvoir voir les resources les plus important de mon pc (RAM, CPU, état du réseau).
+- **US- 1** : `Affichage sur un écran externe (Francois)`: En tant qu'utilisateur je souhaite pouvoir voir les ressources les plus important de mon pc (RAM, CPU, état du réseau).
+
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
 
 - **US- 2** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
