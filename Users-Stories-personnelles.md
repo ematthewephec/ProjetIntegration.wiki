@@ -6,7 +6,7 @@ US-2 : `Affichage sur un écran externe` : En tant qu'utilisateur je souhaite po
 ***
 
 
-Lorsque l'application est lancée sur l'ordinateur de l'utilisateur, cela envois les données de la ram, cpu et speed test via le port série vers le PIC. Lorsque celui-ci reçois des données, cela déclenche un flag et le PIC se mets alors à écouter les informations qu'il est en train de recevoir. Il va ensuite s'occuper de les stocker dans des variables pour finalement les afficher sur l'écran LCD.
+Lorsque l'application est lancée sur l'ordinateur de l'utilisateur, cela envois les données de la ram, cpu et speed test via le port série vers le PIC. Lorsque celui-ci reçois des données, cela déclenche un flag et le PIC se mets alors à écouter les informations qu'il est en train de recevoir. Il va ensuite s'occuper de les afficher sur l'écran LCD.
 
 
 ### **Fonctionnalitée**
