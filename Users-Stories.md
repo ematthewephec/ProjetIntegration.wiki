@@ -68,13 +68,13 @@
 
 - **US- 15** : `Boite imprimer en 3D`: En tant que client je souhaite que l’écran soit dans un boite imprimer en 3D robuste avec le nom du produit dessus.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/5V61Yl6A/35-us-15-boite-imprimer-en-3d)
 
 - **US- 16** : `Information sur le produit sur le site web`: En tant que client je souhaite pouvoir avoir une description du produit vendue afin d'avoir plus ample information sur celui-ci.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/58sG3YA3/36-us-16-information-sur-le-produit-sur-le-site-web)
 
 - **US- 17** : `Contact`: En tant que client je souhaite que le site web possède un onglet contact afin de pouvoir poser d'éventuelle questions.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/ww4C3Inc/37-us-17-contact)
 
