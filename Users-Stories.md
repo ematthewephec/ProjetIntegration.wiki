@@ -7,15 +7,20 @@ description : utilisation d'un port USB pour transmettre des information du pc j
 
 - **US- 2** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+
 - **US- 3** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
+
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
 
 - **US- 4** : `App disponible sur le site web `: En tant qu'utilisateur je souhaite pouvoir télécharger facilement et rapidement l'application via le site web.
 
-
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
 ## Importance : Elevée
 
 
 - **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possèdent un connectivité USB.
+
 
 - **US- 6** : `Inscription`: En tant que client je souhaite pouvoir m'inscrire sur le site web afin d’accéder au site.
 
