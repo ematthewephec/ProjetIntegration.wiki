@@ -63,32 +63,33 @@ En tant que user je pousse sur le bouton afin de naviguer a Travers les pages
 **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possède une connectivité USB.
 
 ## Description
-There are two goals for this user story. First, it will allow the user to connect the computer check device to his own computer with a USB connection. Second, it’s to allow the user to carry the device anywhere with safety and ease.
+Cette User Stories a deux objectifs. Premièrement, elle permettra à l'utilisateur de connecter le dispositif de contrôle de l'ordinateur à son propre ordinateur avec une connexion USB. Deuxièmement, il s'agit de permettre à l'utilisateur de transporter le dispositif n'importe où en toute sécurité et avec facilité.
 
-### US5.1 - As a user, I would like to connect the diagnostic device to the computer using USB
+### US5.1 - En tant qu'utilisateur, je voudrais connecter l'appareil de diagnostic à l'ordinateur à l'aide d'une connexion USB.
 
-This is a major component of the project as the user will not be able to run diagnostic tests on his computer if the device is not connected. Being able to detect the USB device is system-dependent. Since the project is developed on Windows, we will be using either Windows Management Instrumentation or a python binding. [Link](https://stackoverflow.com/questions/47495206/how-to-detect-a-new-usb-device-is-connected-on-python)
+Il s'agit d'un élément majeur du projet car l'utilisateur ne pourra pas effectuer de tests de diagnostic sur son ordinateur si le dispositif n'est pas connecté. La capacité à détecter le périphérique USB dépend du système. Comme le projet est développé sous Windows, nous utiliserons soit Windows Management Instrumentation, soit une liaison python. [Link](https://stackoverflow.com/questions/47495206/how-to-detect-a-new-usb-device-is-connected-on-python)
 
-### US 5.2 - As a user, I would like to carry the diagnostic device in my bag or pockets without any problems.
+### US 5.2 - En tant qu'utilisateur, j'aimerais pouvoir transporter l'appareil de diagnostic dans mon sac sans aucun problème.
 
-Being able to carry the device without extra wiring is great, but we also have to ensure that it will not break or malfunction after being carried outside. To protect the device from outside elements, we must encase it inside a protective shell, made from durable and environment-friendly materials. Also, the device must also be small enough to fit inside a bag or a pocket, so as to not have difficulty carrying it.
+Pouvoir transporter l'appareil sans câblage supplémentaire est une bonne chose mais nous devons également nous assurer qu'il ne se cassera pas ou ne fonctionnera pas mal après avoir été transporté à l'extérieur. Pour protéger l'appareil des éléments extérieurs, nous devons l'enfermer dans une coque de protection, fabriquée à partir de matériaux durables et respectueux de l'environnement. L'appareil doit également être suffisamment petit pour tenir dans un sac , afin de ne pas avoir de difficulté à le transporter.
 
 ## Validation
 
-In order to fully validate this user story, a few things must happen:
+Afin de valider pleinement cette histoire d'utilisateur, certaines choses doivent se produire :
 
-### General prerequisites
-The user must have:
-* A test computer with the diagnostic software installed
-* The diagnostics device
+
+### Prérequis généraux
+L'utilisateur doit disposer de :
+* Un ordinateur de test avec le logiciel de diagnostic installé
+* L'appareil de diagnostic
 
 ### US5.1 
-* The computer must be able to detect the device.
-* The computer must ensure the device is connected.
-* The device must be able to transmit data to and from the computer.
+* L'ordinateur doit être capable de détecter l'appareil.
+* L'ordinateur doit s'assurer que l'appareil est connecté.
+* L'appareil doit être capable de transmettre des données vers et depuis l'ordinateur.
 
 ### US5.2
-* The diagnostics device must be encased in protective casing.
-* The diagnostics device must not malfunction after a series of stress tests. 
-* The diagnostics device must fit in any bag or pocket.
+* L'appareil de diagnostic doit être enfermé dans un boîtier de protection.
+* L'appareil de diagnostic ne doit pas présenter de dysfonctionnement après une série de tests de résistance.
+* L'appareil de diagnostic doit pouvoir se glisser dans n'importe quel sac ou poche.
 
