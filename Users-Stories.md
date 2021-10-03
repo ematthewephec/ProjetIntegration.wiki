@@ -7,15 +7,16 @@
 
 - **US- 2** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/CKs1vEz4/5-us-2-affichage-multiple-sur-lapplication)
 
 - **US- 3** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/u68Xxkrg/20-us-3-rapport-dutilisation-des-ressources)
 
 - **US- 4** : `App disponible sur le site web `: En tant qu'utilisateur je souhaite pouvoir télécharger facilement et rapidement l'application via le site web.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/wJ6Le116/21-us-4-app-disponible-sur-le-site-web)
+
 ## Importance : Elevée
 
 
