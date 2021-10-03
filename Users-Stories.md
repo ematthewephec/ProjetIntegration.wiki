@@ -3,7 +3,7 @@
 
 - **US- 1** : `Affichage sur un écran externe (Francois)`: En tant qu'utilisateur je souhaite pouvoir voir les ressources les plus important de mon pc (RAM, CPU, état du réseau).
 
-description : [Lien Trello](https://trello.com/c/ZXt7BBc7/4-us-1-affichage-sur-un-%C3%A9cran-externe)
+    description : [Lien Trello](https://trello.com/c/ZXt7BBc7/4-us-1-affichage-sur-un-%C3%A9cran-externe)
 
 - **US- 2** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
 
