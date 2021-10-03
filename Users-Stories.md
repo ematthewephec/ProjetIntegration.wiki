@@ -21,38 +21,59 @@ description : utilisation d'un port USB pour transmettre des information du pc j
 
 - **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possèdent un connectivité USB.
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
 
 - **US- 6** : `Inscription`: En tant que client je souhaite pouvoir m'inscrire sur le site web afin d’accéder au site.
 
 
 - **US- 7** : `Connexion `: En tant que client je souhaite pouvoir me connecter au site web afin de pouvoir .
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
 
 - **US- 8** : `Boutons poussoirs (Matthew)`: En tant qu'utilisateur je souhaite pouvoir modifier l'information affichée à l'écran à l'aide de boutons poussoirs.
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+
 - **US- 9** : `Barre de navigation App`: En tant que utilisateur je souhaite que l’application possède une barre de navigation afin de simplifier la navigation. 
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
 
 - **US- 10** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation.
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+
 - **US- 11** : `Speed test`: En tant que utilisateur je souhaite pouvoir effectuer un speed test à l’aide de application et du site web
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+
 - **US- 12** : `Scan network`: En tant que utilisateur je souhaite pouvoir effectuer un scan de mon réseau personnel 
+
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
 
 ## Importance : Moyenne
 
 
 - **US- 13** : `Responsive site web`: En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+
 
  - **US- 14** : `Responsive App`: En tant que client je souhaite que l’App soit responsive afin qu'il soit utilisable sur tout type d'appareil.
+
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+
 
 ## Importance : Faible
 
 - **US- 15** : `Boite imprimer en 3D`: En tant que client je souhaite que l’écran soit dans un boite imprimer en 3D robuste avec le nom du produit dessus.
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+
 - **US- 16** : `Information sur le produit sur le site web`: En tant que client je souhaite pouvoir avoir une description du produit vendue afin d'avoir plus ample information sur celui-ci.
+
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
 
 - **US- 17** : `Contact`: En tant que client je souhaite que le site web possède un onglet contact afin de pouvoir poser d'éventuelle questions.
 
+description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
 
