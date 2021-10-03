@@ -22,47 +22,47 @@
 
 - **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possèdent un connectivité USB.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/n38sLQao/22-us-5-%C3%A9cran-portable-et-connectivit%C3%A9-usb)
 
 - **US- 6** : `Inscription`: En tant que client je souhaite pouvoir m'inscrire sur le site web afin d’accéder au site.
 
+    description : [Lien Trello](https://trello.com/c/qIgCC3ad/23-us-6-inscription)
 
 - **US- 7** : `Connexion `: En tant que client je souhaite pouvoir me connecter au site web afin de pouvoir .
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/4CjkY5oc/24-us-7-connexion)
 
 - **US- 8** : `Boutons poussoirs (Matthew)`: En tant qu'utilisateur je souhaite pouvoir modifier l'information affichée à l'écran à l'aide de boutons poussoirs.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/uymFYRvv/25-us-8-boutons-poussoirs)
 
 - **US- 9** : `Barre de navigation App`: En tant que utilisateur je souhaite que l’application possède une barre de navigation afin de simplifier la navigation. 
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/UxfH5wLC/26-us-9-barre-de-navigation-app)
 
 - **US- 10** : `Barre navigation site web`: En tant que client je souhaite que le site web possède une barre de navigation afin de simplifier la navigation.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/xIOgUG89/28-us-10-barre-navigation-site-web)
 
 - **US- 11** : `Speed test`: En tant que utilisateur je souhaite pouvoir effectuer un speed test à l’aide de application et du site web
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/SBHothgq/27-us-11-speed-test)
 
 - **US- 12** : `Scan network`: En tant que utilisateur je souhaite pouvoir effectuer un scan de mon réseau personnel 
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/zKDhsbfr/29-us-12-scan-network)
 
 ## Importance : Moyenne
 
 
 - **US- 13** : `Responsive site web`: En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
+    description : [Lien Trello](https://trello.com/c/x0EmViaM/30-us-13-responsive-site-web)
 
 
  - **US- 14** : `Responsive App`: En tant que client je souhaite que l’App soit responsive afin qu'il soit utilisable sur tout type d'appareil.
 
-description : utilisation d'un port USB pour transmettre des information du pc jusqu'à l'écran externe
-
+    description : [Lien Trello](https://trello.com/c/IXSnjqSS/31-us-14-responsive-app)
 
 ## Importance : Faible
 
