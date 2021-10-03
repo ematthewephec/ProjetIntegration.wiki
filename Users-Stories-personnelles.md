@@ -63,12 +63,32 @@ En tant que user je pousse sur le bouton afin de naviguer a Travers les pages
 **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possède une connectivité USB.
 
 ## Description
+There are two goals for this user story. First, it will allow the user to connect the computer check device to his own computer with a USB connection. Second, it’s to allow the user to carry the device anywhere with safety and ease.
 
-L'utilisateur doit pouvoir stocker l'appareil dans son sac et le transporter dans n'importe quel lieu sans difficulté. Aussi, il doit pouvoir connecter cet appareil aux différents ordinateurs par une connexion USB.
+### US5.1 - As a user, I would like to connect the diagnostic device to the computer using USB
 
-## Prérequis
-* Un ordinateur pour faire les tests
-* L’appareil qui fait les tests
-* Le logiciel d’appareil installé dans l’ordinateur
-* Une cable USB compatible
-* Une boîte portable pour protéger l’appareil
+This is a major component of the project as the user will not be able to run diagnostic tests on his computer if the device is not connected. Being able to detect the USB device is system-dependent. Since the project is developed on Windows, we will be using either Windows Management Instrumentation or a python binding. [Link](https://stackoverflow.com/questions/47495206/how-to-detect-a-new-usb-device-is-connected-on-python)
+
+### US 5.2 - As a user, I would like to carry the diagnostic device in my bag or pockets without any problems.
+
+Being able to carry the device without extra wiring is great, but we also have to ensure that it will not break or malfunction after being carried outside. To protect the device from outside elements, we must encase it inside a protective shell, made from durable and environment-friendly materials. Also, the device must also be small enough to fit inside a bag or a pocket, so as to not have difficulty carrying it.
+
+## Validation
+
+In order to fully validate this user story, a few things must happen:
+
+### General prerequisites
+The user must have:
+* A test computer with the diagnostic software installed
+* The diagnostics device
+
+### US5.1 
+* The computer must be able to detect the device.
+* The computer must ensure the device is connected.
+* The device must be able to transmit data to and from the computer.
+
+### US5.2
+* The diagnostics device must be encased in protective casing.
+* The diagnostics device must not malfunction after a series of stress tests. 
+* The diagnostics device must fit in any bag or pocket.
+
