@@ -80,11 +80,11 @@
 # a faire
 
 
-- **US- 3** : `affichage de la mémoire` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées RAM 
+- **US- 3** : `affichage de la mémoire` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la RAM 
 
 description : [Lien Trello]
 
-- **US- 3** : `affichage du CPU` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées CPU
+- **US- 3** : `affichage du CPU` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées au CPU
 
 description : [Lien Trello]
 
@@ -93,12 +93,12 @@ description : [Lien Trello]
 description : [Lien Trello]
 
 
-- **US- 3** : `affichage de la batterie` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à ma batterie
+- **US- 3** : `affichage de la batterie` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la batterie
 
 description : [Lien Trello]
 
 
-- **US- 3** : `affichage de la température`: en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la température de mon pc 
+- **US- 3** : `affichage de la température`: en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la température du pc 
 
 description : [Lien Trello]
 
