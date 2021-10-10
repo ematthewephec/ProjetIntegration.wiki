@@ -58,6 +58,7 @@ En tant que user je pousse sur le bouton afin de naviguer a Travers les pages
 
 - **US- 3** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
 
+
 # Cruz Gabrielle
 
 **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possède une connectivité USB.
