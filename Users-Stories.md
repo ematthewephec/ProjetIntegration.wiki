@@ -76,6 +76,10 @@
 
     description : [Lien Trello](https://trello.com/c/ww4C3Inc/37-us-17-contact)
 
+
+# a faire
+
+
 - **US- 3** : `affichage de la mémoire` : en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées RAM 
 
 description : [Lien Trello]
