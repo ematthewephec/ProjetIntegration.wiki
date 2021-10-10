@@ -58,9 +58,9 @@ En tant que user je pousse sur le bouton afin de naviguer a Travers les pages
 
 - **US- 3** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de ressources de mes précédentes utilisations.
 
-## description 
+### description 
 
-Cette User Storie consiste en l'affichage d'un rapport global des ressources d'un pc sur une période données, ces ressources pouvant être choisis à partir d'un filtre. Ce rapport se trouvera dans l'onglet principale du site web et seras donc facilement accessible. le rapport peut s'atteler au maximum sur 10 jours. Il permet à l'utilisateur d'avoir un bon récapitulatif d'utilisation et peut aussi lui permettre de déceler certain problème.  
+Cette User Storrie consiste en l'affichage d'un rapport global des ressources d'un pc sur une période données, ces ressources pouvant être choisis à partir d'un filtre. Ce rapport se trouvera dans l'onglet principale du site web et seras donc facilement accessible. le rapport peut s'atteler au maximum sur 10 jours. Il permet à l'utilisateur d'avoir un bon récapitulatif d'utilisation et peut aussi lui permettre de déceler certain problème.  
 
 ### **Fonctionnalitée**
 
