@@ -78,8 +78,8 @@
 
     description : [Lien Trello](https://trello.com/c/ww4C3Inc/37-us-17-contact)
 
-- **US- 3** : affichage de la memoire
-- **US- 3** : affichage du cpu 
-- **US- 3** : affichage batterie 
-- **US- 3** : affichage temperature
-- **US- 3** : affichage disk
+- **US- 3** : `affichage de la mémoire`
+- **US- 3** : `affichage de la cpu`
+- **US- 3** : `affichage de la info`
+- **US- 3** : `affichage de la batterie`
+- **US- 3** : `affichage de la temperature`
