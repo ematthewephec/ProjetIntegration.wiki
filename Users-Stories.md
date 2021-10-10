@@ -5,9 +5,14 @@
 
     description : [Lien Trello](https://trello.com/c/ZXt7BBc7/4-us-1-affichage-sur-un-%C3%A9cran-externe)
 
-- **US- 2** : `Affichage multiple sur l’application`:  En tant qu'utilisateur je souhaite que l'application affiche une multitude d'information sur mon ordinateur tel que des graphiques …
+- **US- 3** : affichage de la memoire
+- **US- 3** : affichage du cpu 
+- **US- 3** : affichage batterie 
+- **US- 3** : affichage network
+- **US- 3** : affichage temperature
+- **US- 3** : affichage disk
 
-    description : [Lien Trello](https://trello.com/c/CKs1vEz4/5-us-2-affichage-multiple-sur-lapplication)
+
 
 - **US- 3** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
 
