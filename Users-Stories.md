@@ -77,7 +77,24 @@
     description : [Lien Trello](https://trello.com/c/ww4C3Inc/37-us-17-contact)
 
 - **US- 3** : `affichage de la mémoire` : en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées RAM 
+
+description : [Lien Trello]
+
 - **US- 3** : `affichage de la cpu` : en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées CPU
+
+description : [Lien Trello]
+
 - **US- 3** : `affichage de la info`: en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à mon pc 
+
+description : [Lien Trello]
+
+
 - **US- 3** : `affichage de la batterie` : en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à ma batterie
+
+description : [Lien Trello]
+
+
 - **US- 3** : `affichage de la temperature`: en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à la température de mon pc 
+
+description : [Lien Trello]
+
