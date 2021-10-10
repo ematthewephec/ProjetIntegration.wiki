@@ -7,8 +7,6 @@
 
 
 
-
-
 - **US- 3** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de resources de mes précédentes utilisations.
 
     description : [Lien Trello](https://trello.com/c/u68Xxkrg/20-us-3-rapport-dutilisation-des-ressources)
@@ -78,8 +76,8 @@
 
     description : [Lien Trello](https://trello.com/c/ww4C3Inc/37-us-17-contact)
 
-- **US- 3** : `affichage de la mémoire`
-- **US- 3** : `affichage de la cpu`
-- **US- 3** : `affichage de la info`
-- **US- 3** : `affichage de la batterie`
-- **US- 3** : `affichage de la temperature`
+- **US- 3** : `affichage de la mémoire` : en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées RAM 
+- **US- 3** : `affichage de la cpu` : en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées CPU
+- **US- 3** : `affichage de la info`: en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à mon pc 
+- **US- 3** : `affichage de la batterie` : en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à ma batterie
+- **US- 3** : `affichage de la temperature`: en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à la température de mon pc 
