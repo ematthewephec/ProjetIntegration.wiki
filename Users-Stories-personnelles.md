@@ -62,8 +62,19 @@ En tant que user je pousse sur le bouton afin de naviguer a Travers les pages
 
 Cette User Storie consiste en l'affichage d'un rapport global des ressources d'un pc sur une période données, ces ressources pouvant être choisis à partir d'un filtre. Ce rapport se trouvera dans l'onglet principale du site web et seras donc facilement accessible. le rapport peut s'atteler au maximum sur 10 jours. Il permet à l'utilisateur d'avoir un bon récapitulatif d'utilisation et peut aussi lui permettre de déceler certain problème.  
 
+### **Fonctionnalitée**
 
-# Cruz Gabrielle
+* **affichage sur une période données**
+
+    
+
+* **utilisation de filtre**
+
+   
+
+* **(affichage multiple) **
+
+    
 
 **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possède une connectivité USB.
 
