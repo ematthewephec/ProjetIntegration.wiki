@@ -5,11 +5,7 @@
 
     description : [Lien Trello](https://trello.com/c/ZXt7BBc7/4-us-1-affichage-sur-un-%C3%A9cran-externe)
 
-- **US- 3** : affichage de la memoire
-- **US- 3** : affichage du cpu 
-- **US- 3** : affichage batterie 
-- **US- 3** : affichage temperature
-- **US- 3** : affichage disk
+
 
 
 
@@ -82,3 +78,8 @@
 
     description : [Lien Trello](https://trello.com/c/ww4C3Inc/37-us-17-contact)
 
+- **US- 3** : affichage de la memoire
+- **US- 3** : affichage du cpu 
+- **US- 3** : affichage batterie 
+- **US- 3** : affichage temperature
+- **US- 3** : affichage disk
