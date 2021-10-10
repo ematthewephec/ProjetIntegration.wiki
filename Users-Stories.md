@@ -84,11 +84,11 @@
 
 description : [Lien Trello]
 
-- **US- 3** : `affichage de la cpu` : en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées CPU
+- **US- 3** : `affichage du CPU` : en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées CPU
 
 description : [Lien Trello]
 
-- **US- 3** : `affichage de la info`: en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à mon pc 
+- **US- 3** : `affichage des informations interne`: en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à mon pc 
 
 description : [Lien Trello]
 
@@ -98,7 +98,7 @@ description : [Lien Trello]
 description : [Lien Trello]
 
 
-- **US- 3** : `affichage de la temperature`: en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à la température de mon pc 
+- **US- 3** : `affichage de la température`: en tant qu'utilisateur je souhaite pouvoir obtenir a tout moment les informations liées à la température de mon pc 
 
 description : [Lien Trello]
 
