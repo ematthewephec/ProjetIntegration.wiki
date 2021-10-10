@@ -8,7 +8,6 @@
 - **US- 3** : affichage de la memoire
 - **US- 3** : affichage du cpu 
 - **US- 3** : affichage batterie 
-- **US- 3** : affichage network
 - **US- 3** : affichage temperature
 - **US- 3** : affichage disk
 
