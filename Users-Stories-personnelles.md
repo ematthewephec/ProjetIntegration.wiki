@@ -74,6 +74,8 @@ Cette User Storie consiste en l'affichage d'un rapport global des ressources d'u
 
 * **(affichage multiple) **
 
+### **Maquette**
+
  # Gabriel Cruz
 
 **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possède une connectivité USB.
