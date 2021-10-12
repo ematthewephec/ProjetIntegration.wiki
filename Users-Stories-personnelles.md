@@ -81,33 +81,24 @@ Cette User Storrie consiste en l'affichage d'un rapport global des ressources d'
 **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possède une connectivité USB.
 
 ## Description
-Cette User Stories a deux objectifs. Premièrement, elle permettra à l'utilisateur de connecter le dispositif de contrôle de l'ordinateur à son propre ordinateur avec une connexion USB. Deuxièmement, il s'agit de permettre à l'utilisateur de transporter le dispositif n'importe où en toute sécurité et avec facilité.
-
-### US5.1 - En tant qu'utilisateur, je voudrais connecter l'appareil de diagnostic à l'ordinateur à l'aide d'une connexion USB.
+Cette User Story a comme objectif de permettre l'utilisateur à connecter le dispositif de contrôle de l'ordinateur à son propre ordinateur avec une connexion USB. 
 
 Il s'agit d'un élément majeur du projet car l'utilisateur ne pourra pas effectuer de tests de diagnostic sur son ordinateur si le dispositif n'est pas connecté. La capacité à détecter le périphérique USB dépend du système. Comme le projet est développé sous Windows, nous utiliserons soit Windows Management Instrumentation, soit une liaison python. [Link](https://stackoverflow.com/questions/47495206/how-to-detect-a-new-usb-device-is-connected-on-python)
-
-### US 5.2 - En tant qu'utilisateur, j'aimerais pouvoir transporter l'appareil de diagnostic dans mon sac sans aucun problème.
-
-Pouvoir transporter l'appareil sans câblage supplémentaire est une bonne chose mais nous devons également nous assurer qu'il ne se cassera pas ou ne fonctionnera pas mal après avoir été transporté à l'extérieur. Pour protéger l'appareil des éléments extérieurs, nous devons l'enfermer dans une coque de protection, fabriquée à partir de matériaux durables et respectueux de l'environnement. L'appareil doit également être suffisamment petit pour tenir dans un sac , afin de ne pas avoir de difficulté à le transporter.
 
 ## Validation
 
 Afin de valider pleinement cette histoire d'utilisateur, certaines choses doivent se produire :
 
-
 ### Prérequis généraux
+
 L'utilisateur doit disposer de :
+
 * Un ordinateur de test avec le logiciel de diagnostic installé
 * L'appareil de diagnostic
 
-### US5.1 
+### Critères de complétion
+
 * L'ordinateur doit être capable de détecter l'appareil.
 * L'ordinateur doit s'assurer que l'appareil est connecté.
-* L'appareil doit être capable de transmettre des données vers et depuis l'ordinateur.
-
-### US5.2
-* L'appareil de diagnostic doit être enfermé dans un boîtier de protection.
-* L'appareil de diagnostic ne doit pas présenter de dysfonctionnement après une série de tests de résistance.
-* L'appareil de diagnostic doit pouvoir se glisser dans n'importe quel sac ou poche.
+* L'appareil doit être capable de transmettre des données vers et depuis l'ordinateur
 
