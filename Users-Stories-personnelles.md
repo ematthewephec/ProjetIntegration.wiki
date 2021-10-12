@@ -78,7 +78,7 @@ Cette User Storrie consiste en l'affichage d'un rapport global des ressources d'
 
  # Gabriel Cruz
 
-**US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit soit transportable facilement et possède une connectivité USB.
+**US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit possède une connectivité USB.
 
 ## Description
 Cette User Story a comme objectif de permettre l'utilisateur à connecter le dispositif de contrôle de l'ordinateur à son propre ordinateur avec une connexion USB. 
