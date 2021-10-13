@@ -60,13 +60,12 @@ En tant que user je pousse sur le bouton afin de naviguer a Travers les pages
 
 ### description 
 
-Cette User Storrie consiste en l'affichage d'un rapport global des ressources d'un pc sur une période données, ces ressources pouvant être choisis à partir d'un filtre. Ce rapport se trouvera dans l'onglet principale du site web et seras donc facilement accessible. le rapport peut s'atteler au maximum sur 10 jours. Il permet à l'utilisateur d'avoir un bon récapitulatif d'utilisation et peut aussi lui permettre de déceler certain problème.  
+Cette User Storrie consiste en l'affichage d'un rapport global des ressources d'un pc sur une période donnée, ces ressources pouvant affichée à partir d'un filtre. Ce rapport se trouvera dans l'onglet principale du site web et seras donc facilement accessible. le rapport peut s'atteler au maximum sur 10 jours. Il permet à l'utilisateur d'avoir un bon récapitulatif d'utilisation et peut aussi lui permettre de déceler certain problème. Différent graphiques seront affichés dépendant les choix fait par l’utilisateur (graphique en bâtonnet, circulaire, en camembert, …)
 
 ### **Fonctionnalitée**
 
 * **affichage sur une période données**
 
-    
 
 * **utilisation de filtre**
 
