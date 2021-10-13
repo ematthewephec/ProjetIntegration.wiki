@@ -3,11 +3,11 @@
 
 - **US- 1** : `Affichage de la mémoire` : En tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la RAM 
 
-    description : Cette user storrie va permettre un affichage de l’utilisation de la mémoire vive du pc et va être dans un onglet spécific. L’affichage de la ram va être représenté sous la forme d’un graphique circulaire qui se refresh tout les 5 secondes. 
+    description : [Lien Trello](https://trello.com/c/b2rCQEqa/45-affichage-de-la-m%C3%A9moire)
 
 - **US- 2** : `Affichage du CPU` : En tant qu'utilisateur je souhaite obtenir à tout moment les informations liées au CPU
 
-    description : Cette user storrie va permettre un affichage de l’utilisation du CPU du pc en pourcentage et va être dans un onglet spécific. L’affichage va être représenté sous la forme d’un graphique en bâtonnet qui se refresh tout les 5 secondes.
+    description : [Lien Trello](https://trello.com/c/ntHMAQ8y/46-us-2-affichage-du-cpu)
 
 - **US- 3** : `Affichage sur un écran externe (Francois)`: En tant qu'utilisateur je souhaite pouvoir voir les ressources les plus important de mon pc (RAM, CPU, état du réseau).
 
@@ -15,18 +15,19 @@
 
 - **US- 4** : `Interface minimal pour App`: En tant qu'utilisateur je souhaite que l’application possède une interface utilisateur 
 
-    description : Cette US consiste en la création d'une application user friendly permettant un affichage agréable des informations concernant l'ordinateur de l'utilisateur mais également de l'envoie de données vers l'écran externe.
+    description : [Lien Trello](https://trello.com/c/tjLMtAja/47-us-4-interface-minimal-pour-app)
 
--**US- 5** : `Affichage de plusieurs informations` : En tant qu'utilisateur je souhaite que l'application affiche d'avantage d'informations sur mon pc.
+- **US- 5** : `Affichage de plusieurs informations` : En tant qu'utilisateur je souhaite que l'application affiche d'avantage d'informations sur mon pc.
+
+    description : [Lien Trello](https://trello.com/c/CKs1vEz4/5-us-2-affichage-multiple-sur-lapplication)
 
 - **US- 6** : `Affichage de la batterie` : En tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la batterie
 
-    description : cette US va permettre que l’utilisateur soit toujours au courant de son niveau de baterrie et quelle applications utilisent le plus de resources. En plus de ca l’utilisateur va savoir si il se trouve dans le bon mode de batterie par rapport a son utilisation. Cette US va etre afficher dans un onglet à part.
+    description : [Lien Trello](https://trello.com/c/cZQXpuEZ/48-us-6-affichage-de-la-batterie)
 
 - **US- 7** : `Affichage de la température`: En tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la température du pc 
 
-    description : Cette US va afficher la température en degré du pc de l’utilisateur en temps réel (refresh 5s). Grace a ça l’utilisateur va pouvoir contrôler la température de son pc et donc savoir si son pc est en surchauffe
-
+    description : [Lien Trello](https://trello.com/c/AZcDCRXy/49-us-7-affichage-de-la-temp%C3%A9rature)
 
 - **US- 8** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de ressources de mes précédentes utilisations.
 
@@ -49,7 +50,7 @@
 
 - **US- 12** : `Connexion application`: en tant qu'utilisateur je souhaite pouvoir me connecter sur l’application pour lié le site web à l’application 
 
-    description : Cette US va permettre à l'utilisateur de se connecter à son compte sur l'application ce qui permettra donc d'avoir des informations sur sa machine mais également d'avoir un affichage de certaine de ces informations sur l'écran externe.
+    description : [Lien Trello](https://trello.com/c/dwXP6mm3/50-us-12-connexion-application)
 
 - **US- 13** : `Connexion `: En tant que client je souhaite pouvoir me connecter au site web afin de pouvoir .
 
@@ -58,7 +59,7 @@
 
 - **US- 14** : `Réinitialisé password`: en tant qu'utilisateur je souhaite pouvoir changer mon password si je l’ai perdu ou qu’il est révéler
 
-    description : Cette US permettra à l'utilisateur inscrit de changer son mot de passe dans le cas ou il l'aurait oublier.
+    description : [Lien Trello](https://trello.com/c/IyfCP2kl/51-us-14-r%C3%A9initialis%C3%A9-password)
 
 - **US- 15** : `Boutons poussoirs (Matthew)`: En tant qu'utilisateur je souhaite pouvoir modifier l'information affichée à l'écran à l'aide de boutons poussoirs.
 
@@ -74,7 +75,7 @@
 
 - **US- 18** : `Envoyer un Mail depuis le site web`: en tant qu'utilisateur je souhaite contacter les responsable depuis le site
 
-    description : Cette US consiste en la création d'une page de contact permettant au utilisateur de poser des éventuelles questions et/ou précisions sur l'application. 
+    description : [Lien Trello](https://trello.com/c/ww4C3Inc/37-us-18-envoyer-un-mail-depuis-le-site-web)
 
 - **US- 19** : `Speed test`: En tant que utilisateur je souhaite pouvoir effectuer un speed test à l’aide de application et du site web
 
@@ -86,22 +87,21 @@
 
 - **US- 21** : `Achat de l’écran`: en tant qu'utilisateur je souhaite pouvoir acheter le produit depuis le site web 
 
-    description : Sur le site web l'utilisateur a la possibilité d'acheter l'écran externe afin de bénéficier de son utilisation avec l'application.
+    description : [Lien Trello](https://trello.com/c/0AK8JBRF/52-us-21-achat-de-l%C3%A9cran)
 
 ## Importance : Moyenne
 
 - **US- 22** : `Indication écran connecté`: en tant qu'utilisateur je souhaite savoir si l’écran est bien connecté avec l’application 
 
-    description : Cette US va permettre à l'utilisateur de savoir si l'écran est connecté ou non à sa machine et cela via un petit affichage dans l'application.
+    description : [Lien Trello](https://trello.com/c/Pluy4rUt/53-us-22-indication-%C3%A9cran-connect%C3%A9)
 
-- **US- 23** : `Maj disponible `: en tant qu'utilisateur je souhaite savoir si je dois mettre à jours le système d'exploitation du pc.
+- **US- 23** : `Maj disponible`: en tant qu'utilisateur je souhaite savoir si je dois mettre à jours le système d'exploitation du pc.
 
-    description : Cette US consiste à prévenir l'utilisateur si il y a une mise à jour de son système d'exploitation disponible. Cela ce fera via l'application.
+    description : [Lien Trello](https://trello.com/c/WCsYTz5z/54-us-23-maj-disponible)
 
+- **US- 24** : `Sélectionner l’ordinateur`: en tant qu'utilisateur je souhaite consulté les ressources d’un ordinateur spécifique
 
-- **US- 24** : `Sélectionner l’ordinateur`: en tant qu'utilisateur je souhaite consulté les resources d’un ordinateur spécifique
-
-    description : Cette US permettra à l'utilisateur de consulter les infomartions de la machines qu'il désire. Il pourra consulter uniquement les données sur les ordinateurs qu'il possède.
+    description : [Lien Trello](https://trello.com/c/7ZI50CMt/55-us-24-s%C3%A9lectionner-lordinateur)
 
 - **US- 25** : `Responsive site web`: En tant que client je souhaite que le site web soit responsive afin qu'il soit utilisable sur tout type d'appareil.
 
@@ -121,7 +121,3 @@
 - **US- 28** : `Information sur le produit sur le site web`: En tant que client je souhaite pouvoir avoir une description du produit vendue afin d'avoir plus ample information sur celui-ci.
 
     description : [Lien Trello](https://trello.com/c/58sG3YA3/36-us-16-information-sur-le-produit-sur-le-site-web)
-
-- **US- 29** : `Contact`: En tant que client je souhaite que le site web possède un onglet contact afin de pouvoir poser d'éventuelle questions.
-
-    description : [Lien Trello](https://trello.com/c/ww4C3Inc/37-us-17-contact)
