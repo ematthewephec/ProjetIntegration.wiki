@@ -1,5 +1,6 @@
 ## Arborescences des fichiers
 ```
+
 check_computer/
 ├─ web_site/
 │  ├─ package.json
@@ -10,4 +11,6 @@ check_computer/
 ├─ électronique/
 │  ├─ schéma_elec
 │  ├─ code_arduino
+├─ .gitignore
+
 ```
