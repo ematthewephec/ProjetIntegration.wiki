@@ -65,14 +65,14 @@ Cette User Storrie consiste en l'affichage d'un rapport global des ressources d'
 ### **Fonctionnalitée**
 
 1. Utilisation du filtre (deux parties)
-1.1. Le filtre pour la période
+     - Le filtre pour la période
 
-1.2. Le filtre pour le choix des ressources 
+     - Le filtre pour le choix des ressources 
 
 2. L’affichage des ressources sélectionnées sur une période 
-2.1. Récupération des données
-2.2. Création des graphiques
-2.3 disposition des graphiques
+     -  Récupération des données
+     -  Création des graphiques
+     -  disposition des graphiques
 
 ### **Maquette**
 
