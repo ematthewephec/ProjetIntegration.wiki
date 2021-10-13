@@ -65,7 +65,7 @@ Cette User Storrie consiste en l'affichage d'un rapport global des ressources d'
 ### **Fonctionnalitée**
 
 1. Utilisation du filtre
-     - Le filtre pour la période : _ L’utilisateur va introduire une période de début et de fin pour effectuer affichage des données et son choix sera enregistré _
+     - Le filtre pour la période : _L’utilisateur va introduire une période de début et de fin pour effectuer affichage des données et son choix sera enregistré_
 
      - Le filtre pour le choix des ressources : _ L’utilisateur va introduire toutes les ressource qu’il veut afficher et son choix sera enregistré _
 
