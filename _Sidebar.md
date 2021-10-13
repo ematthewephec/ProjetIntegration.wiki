@@ -31,6 +31,8 @@
 
 # Organisations et groupes
 
+* [Workflow](https://github.com/ematthewephec/ProjetIntegration/wiki/Workflows)
+
 # Technologies
 
 * [Backend](https://github.com/ematthewephec/ProjetIntegration/wiki/Backend)
