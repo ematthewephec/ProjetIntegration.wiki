@@ -15,6 +15,7 @@
 * [Utilisateurs cibles](https://github.com/ematthewephec/ProjetIntegration/wiki/Utilisateurs-cibles)
 * [Réunions client](https://github.com/ematthewephec/ProjetIntegration/wiki/R%C3%A9unions-avec-le-client)
 * [Notes réunions client](https://github.com/ematthewephec/ProjetIntegration/wiki/Notes-des-r%C3%A9unions-avec-le-client)
+* [Arborescences](https://github.com/ematthewephec/ProjetIntegration/wiki/Arborescences)
 
 # Backlog
 
