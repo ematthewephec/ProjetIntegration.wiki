@@ -130,6 +130,10 @@ description : [Lien Trello]
 
 description : [Lien Trello]
 
-- **US- 13** : ``: en tant qu'utilisateur je souhaite
+- **US- 13** : `Maj disponible des composants`: en tant qu'utilisateur je souhaite savoir si je dois mettre à jours les composants du pc
+
+description : [Lien Trello]
+
+- **US- 14** : ``: en tant qu'utilisateur je souhaite 
 
 description : [Lien Trello]
