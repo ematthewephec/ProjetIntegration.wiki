@@ -1,4 +1,3 @@
-## Sprint 2
 # SCRUM PLANING
 TT: Création de la base de donnée permettant le stockage des ressources de l'ordinateur (cpu, ram, speed test, ...)
 
@@ -22,3 +21,4 @@ Nombre d'heures: 10
 
 Responsable: Matthew 
 
+Total : 31 heures
