@@ -106,14 +106,14 @@ description : [Lien Trello]
 
 description : [Lien Trello]
 
-- **US- 3** : ``: en tant qu'utilisateur je souhaite 
+- **US- 3** : `Indication écran connecté`: en tant qu'utilisateur je souhaite savoir si l’écran est bien connecté avec l’application 
 
 description : [Lien Trello]
 
-- **US- 3** : ``: en tant qu'utilisateur je souhaite 
+- **US- 3** : `Interface minimal pour App`: en tant qu'utilisateur je souhaite que l’application possède une interface utilisateur 
 
 description : [Lien Trello]
 
-- **US- 3** : ``: en tant qu'utilisateur je souhaite 
+- **US- 3** : `Achat de l’écran`: en tant qu'utilisateur je souhaite pouvoir acheter le produit depuis le site web 
 
 description : [Lien Trello]
