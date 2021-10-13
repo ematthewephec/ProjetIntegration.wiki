@@ -80,11 +80,11 @@
 # a faire
 
 
-- **US- 3** : `Affichage de la mémoire` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la RAM 
+- **US- 1** : `Affichage de la mémoire` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la RAM 
 
 description : [Lien Trello]
 
-- **US- 3** : `Affichage du CPU` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées au CPU
+- **US- 2** : `Affichage du CPU` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées au CPU
 
 description : [Lien Trello]
 
@@ -93,35 +93,43 @@ description : [Lien Trello]
 description : [Lien Trello]
 
 
-- **US- 3** : `Affichage de la batterie` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la batterie
+- **US- 4** : `Affichage de la batterie` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la batterie
 
 description : [Lien Trello]
 
 
-- **US- 3** : `Affichage de la température`: en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la température du pc 
+- **US- 5** : `Affichage de la température`: en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la température du pc 
 
 description : [Lien Trello]
 
-- **US- 3** : `Connexion application`: en tant qu'utilisateur je souhaite pouvoir me connecter sur l’application pour lié le site web à l’application 
+- **US- 6** : `Connexion application`: en tant qu'utilisateur je souhaite pouvoir me connecter sur l’application pour lié le site web à l’application 
 
 description : [Lien Trello]
 
-- **US- 3** : `Indication écran connecté`: en tant qu'utilisateur je souhaite savoir si l’écran est bien connecté avec l’application 
+- **US- 7** : `Indication écran connecté`: en tant qu'utilisateur je souhaite savoir si l’écran est bien connecté avec l’application 
 
 description : [Lien Trello]
 
-- **US- 3** : `Interface minimal pour App`: en tant qu'utilisateur je souhaite que l’application possède une interface utilisateur 
+- **US- 8** : `Interface minimal pour App`: en tant qu'utilisateur je souhaite que l’application possède une interface utilisateur 
 
 description : [Lien Trello]
 
-- **US- 3** : `Achat de l’écran`: en tant qu'utilisateur je souhaite pouvoir acheter le produit depuis le site web 
+- **US- 9** : `Achat de l’écran`: en tant qu'utilisateur je souhaite pouvoir acheter le produit depuis le site web 
 
 description : [Lien Trello]
 
-- **US- 3** : ``: en tant qu'utilisateur je souhaite 
+- **US- 10** : `Envoyer un Mail depuis le site web`: en tant qu'utilisateur je souhaite contacter les responsable depuis le site
 
-description : [Lien 
+description : [Lien Trello]
 
-- **US- 3** : `Achat de l’écran`: en tant qu'utilisateur je souhaite 
+- **US- 11** : `Réinitialisé password`: en tant qu'utilisateur je souhaite pouvoir changer mon password si je l’ai perdu ou qu’il est révéler
+
+description : [Lien Trello]
+
+- **US- 12** : `Sélectionner l’ordinateur`: en tant qu'utilisateur je souhaite consulté les resources d’un ordinateur spécifique
+
+description : [Lien Trello]
+
+- **US- 13** : ``: en tant qu'utilisateur je souhaite
 
 description : [Lien Trello]
