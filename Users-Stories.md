@@ -105,36 +105,32 @@ description : Cette US va afficher la température en degré du pc de l’utilis
 
 - **US- 6** : `Connexion application`: en tant qu'utilisateur je souhaite pouvoir me connecter sur l’application pour lié le site web à l’application 
 
-description : [Lien Trello]
+description : Cette US va permettre à l'utilisateur de se connecter à son compte sur l'application ce qui permettra donc d'avoir des informations sur sa machine mais également d'avoir un affichage de certaine de ces informations sur l'écran externe.
 
 - **US- 7** : `Indication écran connecté`: en tant qu'utilisateur je souhaite savoir si l’écran est bien connecté avec l’application 
 
-description : [Lien Trello]
+description : Cette US va permettre à l'utilisateur de savoir si l'écran est connecté ou non à sa machine et cela via un petit affichage dans l'application.
 
 - **US- 8** : `Interface minimal pour App`: en tant qu'utilisateur je souhaite que l’application possède une interface utilisateur 
 
-description : [Lien Trello]
+description : Cette US consiste en la création d'une application user friendly permettant un affichage agréable des informations concernant l'ordinateur de l'utilisateur mais également de l'envoie de données vers l'écran externe.
 
 - **US- 9** : `Achat de l’écran`: en tant qu'utilisateur je souhaite pouvoir acheter le produit depuis le site web 
 
-description : [Lien Trello]
+description : Sur le site web l'utilisateur a la possibilité d'acheter l'écran externe afin de bénéficier de son utilisation avec l'application.
 
 - **US- 10** : `Envoyer un Mail depuis le site web`: en tant qu'utilisateur je souhaite contacter les responsable depuis le site
 
-description : [Lien Trello]
+description : Cette US consiste en la création d'une page de contact permettant au utilisateur de poser des éventuelles questions et/ou précisions sur l'application. 
 
 - **US- 11** : `Réinitialisé password`: en tant qu'utilisateur je souhaite pouvoir changer mon password si je l’ai perdu ou qu’il est révéler
 
-description : [Lien Trello]
+description : Cette US permettra à l'utilisateur inscrit de changer son mot de passe dans le cas ou il l'aurait oublier.
 
 - **US- 12** : `Sélectionner l’ordinateur`: en tant qu'utilisateur je souhaite consulté les resources d’un ordinateur spécifique
 
-description : [Lien Trello]
+description : Cette US permettra à l'utilisateur de consulter les infomartions de la machines qu'il désire. Il pourra consulter uniquement les données sur les ordinateurs qu'il possède.
 
-- **US- 13** : `Maj disponible des composants`: en tant qu'utilisateur je souhaite savoir si je dois mettre à jours les composants du pc
+- **US- 13** : `Maj disponible `: en tant qu'utilisateur je souhaite savoir si je dois mettre à jours le système d'exploitation du pc.
 
-description : [Lien Trello]
-
-- **US- 14** : ``: en tant qu'utilisateur je souhaite 
-
-description : [Lien Trello]
+description : Cette US consiste à prévenir l'utilisateur si il y a une mise à jour de son système d'exploitation disponible. Cela ce fera via l'application.
