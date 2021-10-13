@@ -100,7 +100,8 @@ description : cette US va permettre que l’utilisateur soit toujours au courant
 
 - **US- 5** : `Affichage de la température`: en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la température du pc 
 
-description : [Lien Trello]
+description : Cette US va afficher la température en degré du pc de l’utilisateur en temps réel (refresh 5s). Grace a ça l’utilisateur va pouvoir contrôler la température de son pc et donc savoir si son pc est en surchauffe
+ 
 
 - **US- 6** : `Connexion application`: en tant qu'utilisateur je souhaite pouvoir me connecter sur l’application pour lié le site web à l’application 
 
