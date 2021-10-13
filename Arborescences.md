@@ -1,6 +1,6 @@
 ## Arborescences des fichiers
-
-```check_computer/
+```
+check_computer/
 ├─ web_site/
 │  ├─ package.json
 │  ├─ server.js
@@ -9,4 +9,5 @@
 │  ├─ app.py
 ├─ électronique/
 │  ├─ schéma_elec
-│  ├─ code_arduino```
+│  ├─ code_arduino
+```
