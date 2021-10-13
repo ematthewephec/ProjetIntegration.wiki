@@ -66,23 +66,30 @@ Cette User Storrie consiste en l'affichage d'un rapport global des ressources d'
 
 1. Utilisation du filtre
      - Le filtre pour la période
+
 L’utilisateur va introduire une période de début et de fin pour effectuer affichage des données et son choix sera enregistré 
 
      - Le filtre pour le choix des ressources 
 
 L’utilisateur va introduire toutes les ressource qu’il veut afficher et son choix sera enregistré
 
-     - bouton appliquer le filtre 
+     - Bouton appliquer le filtre 
+
 Les choix qui ont été enregistrées vont être re envoyer a la base de données grâce à un appel et les données correspondant vont être renvoyer.
 
 Rem : par défaut un appel sera envoyé avec un affichage par défaut correspondant au dernière utilisation de l’utilisateur
 
 2. L’affichage des ressources sélectionnées sur une période 
      -  Récupération des données
+
 Les données reçu vont être stocker dans un tableau et seront divisées par resources et trié sur une période 
+
      -  Création des graphiques
+
 Les données stockées dans le tableau vont permettre la création de graphique qui vont être builder grâce à différentes fonctions
+
      -  disposition des graphiques
+
 Les graphiques vont être disposer de façon que l’affichage soit responsive et que leur disposition soit logique
 
 ### **Maquette**
