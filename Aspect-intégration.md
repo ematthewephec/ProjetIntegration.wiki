@@ -3,4 +3,4 @@ Elle permet également d'envoyer certaines information vers une carte électroni
 
 De plus, notre projet sera composé d'une partie `développement web` qui sera constitué d'une base de donnée permettant le stockage des informations relative à l'ordinateur du client mais également un site web afin qu'il puisse les consultés aisément.
 
-Dernièrement, le projet aura également une partie `électronique` principalement composée d'un micro-processeur PIC ainsi que d'un écran LCD permettant un affichage externe au moniteur du client.
+Dernièrement, le projet aura également une partie `électronique` principalement composée d'un micro-processeur PIC / arduino  ainsi que d'un écran LCD permettant un affichage externe au moniteur du client.
