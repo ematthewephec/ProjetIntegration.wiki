@@ -29,6 +29,8 @@
 
 # Sprints
 
+# Organisations et groupes
+
 # Technologies
 
 * [Backend](https://github.com/ematthewephec/ProjetIntegration/wiki/Backend)
