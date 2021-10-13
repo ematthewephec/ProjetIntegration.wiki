@@ -1,4 +1,3 @@
-## Sprint 1
  # Sprint Planning Meeting 
 US- 1 : Affichage sur un écran externe En tant qu'utilisateur je souhaite pouvoir voir les ressources les plus important de mon pc (RAM, CPU, état du réseau).
 Nombre d’heures : 20
