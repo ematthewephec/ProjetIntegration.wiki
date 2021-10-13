@@ -90,12 +90,12 @@ description : Cette user storrie va permettre un affichage de l’utilisation du
 
 - **US- 3** : `Affichage des informations interne`: en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à mon pc 
 
-description : [Lien Trello]
+description : cette US va permettre que l’utilisateur soit au courant de toutes les mises à jours possibles sur les composants qu’il possèdent, comme par exemple : la version Windows, si la carte graphique est à jour, … . Cette US va etre afficher dans un onglet à part.
 
 
 - **US- 4** : `Affichage de la batterie` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la batterie
 
-description : [Lien Trello]
+description : cette US va permettre que l’utilisateur soit toujours au courant de son niveau de baterrie et quelle applications utilisent le plus de resources. En plus de ca l’utilisateur va savoir si il se trouve dans le bon mode de batterie par rapport a son utilisation. Cette US va etre afficher dans un onglet à part.
 
 
 - **US- 5** : `Affichage de la température`: en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la température du pc 
