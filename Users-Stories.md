@@ -82,11 +82,11 @@
 
 - **US- 1** : `Affichage de la mémoire` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la RAM 
 
-description : [Lien Trello]
+description : Cette user storrie va permettre un affichage de l’utilisation de la mémoire vive du pc et va être dans un onglet spécific. L’affichage de la ram va être représenté sous la forme d’un graphique circulaire qui se refresh tout les 5 secondes. 
 
 - **US- 2** : `Affichage du CPU` : en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées au CPU
 
-description : [Lien Trello]
+description : Cette user storrie va permettre un affichage de l’utilisation du CPU du pc en pourcentage et va être dans un onglet spécific. L’affichage va être représenté sous la forme d’un graphique en bâtonnet qui se refresh tout les 5 secondes.
 
 - **US- 3** : `Affichage des informations interne`: en tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à mon pc 
 
