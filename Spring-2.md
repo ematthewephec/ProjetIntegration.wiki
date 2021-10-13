@@ -1,6 +1,6 @@
 ## Sprint 2
 # SCRUM PLANING
-TT: Création DB: Création de la base de donnée permettant le stockage des ressources de l'ordinateur (cpu, ram, speed test, ...)
+TT: Création de la base de donnée permettant le stockage des ressources de l'ordinateur (cpu, ram, speed test, ...)
 
 Nombre d'heures: 4
 
