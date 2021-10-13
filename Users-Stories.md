@@ -102,3 +102,18 @@ description : [Lien Trello]
 
 description : [Lien Trello]
 
+- **US- 3** : `Connexion application`: en tant qu'utilisateur je souhaite pouvoir me connecter sur l’application pour lié le site web à l’application 
+
+description : [Lien Trello]
+
+- **US- 3** : ``: en tant qu'utilisateur je souhaite 
+
+description : [Lien Trello]
+
+- **US- 3** : ``: en tant qu'utilisateur je souhaite 
+
+description : [Lien Trello]
+
+- **US- 3** : ``: en tant qu'utilisateur je souhaite 
+
+description : [Lien Trello]
