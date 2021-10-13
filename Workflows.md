@@ -8,7 +8,7 @@ Une fois qu'un développeur a terminé de travailler sur une fonctionnalité, il
 Les autres développeurs ont ainsi la possibilité d'examiner les changements avant que ceux-ci ne soient intégrés à la base de code principale.
 <br></br>
 
-![image]()<br></br>
+![image](https://github.com/ematthewephec/ProjetIntegration/blob/App-GUI/photos/gitflow.png)<br></br>
 
 
 
