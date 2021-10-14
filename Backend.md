@@ -1,3 +1,5 @@
+# Node JS
+
 En ce qui concerne le backend du site web nous avons décidé d'utiliser le `nodeJS` car nous connaissons tous le langage `javascript` et donc la prise en main de NodeJs sera très simplifiée. De plus, NodeJs est très efficace en ce qui concerne le traitement de nombreuses requêtes simultanée et les gères très efficacement.
 
 Tout cela est due à sa conception asynchrone  qui permet d'éviter les attentes et d'ainsi lancer plusieurs requêtes en parallèles.
