@@ -1,10 +1,10 @@
 
 ## Workflow : 
 
-Le principe de base du workflow de branche par fonctionnalité est que chaque fonctionnalité est développée dans une branche prévue à cet effet plutôt que dans la branche master. Grâce à cette encapsulation, plusieurs développeurs peuvent travailler aisément sur une même fonctionnalité sans modifier la base de code principale.
+Le principe de base du workflow de branche par fonctionnalité est que 3 type de branche vont être crée, une branche main, une branche dev qui vient la branch main et les branches Features qui vont être crées pour chaque fonctionnalité (ou user stores) qui est développée depuis la branche dev. Grâce à cette encapsulation, plusieurs développeurs peuvent travailler aisément sur une même fonctionnalité sans modifier la base de code principale.
 
 Les branches permettent non seulement de développer des fonctionnalités de manière isolée, mais aussi de discuter des changements grâce aux pulls request.
-Une fois qu'un développeur a terminé de travailler sur une fonctionnalité, il ne fait pas directement un merge dans master. Au lieu de cela, il « push » la branche de fonctionnalité vers le serveur central et fait une pull request pour demander de merger ses ajouts dans master.
+Une fois qu'un développeur a terminé de travailler sur une fonctionnalité, il fait directement un merge de la nouvelle fonctionnalité dans la branche dev.
 Les autres développeurs ont ainsi la possibilité d'examiner les changements avant que ceux-ci ne soient intégrés à la base de code principale.
 <br></br>
 
