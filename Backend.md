@@ -17,3 +17,5 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | Beaucoup d'outils pour le développement| |
 | Très proche du JS | |
 | Permet le multi plateforme | |
+
+## autre technologie justification
