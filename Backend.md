@@ -1,4 +1,4 @@
-# Node JS
+# Node JS (JS)
 
 En ce qui concerne le backend du site web nous avons décidé d'utiliser le `nodeJS` car nous connaissons tous le langage `javascript` et donc la prise en main de NodeJs sera très simplifiée. De plus, NodeJs est très efficace en ce qui concerne le traitement de nombreuses requêtes simultanée et les gères très efficacement.
 
@@ -22,7 +22,7 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 
 ## Autre technologie justification
 
-### Flask
+### Flask (PYTHON)
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
 | Fullstack JavaScript | Peu de documentation officielle|
@@ -32,7 +32,7 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | Beaucoup d'outils pour le développement| |
 | Très proche du JS | |
 | Permet le multi plateforme | |
-### Symfony
+### Symfony (PHP)
 Symfony est un puissant framework PHP utilisé pour développer des applications web ou des sites web complexes, voire haut de gamme. Relativement simple d’accès, Symfony est un ensemble de composants (ou « bibliothèques ») qui facilitent le développement web en réduisant de façon considérable le temps et l’effort requis pour créer des composants génériques.
 
 --------
@@ -53,7 +53,8 @@ Symfony peut être utilisé pour construire des applications robustes dans un co
 | extensibilité (nbr bundle)| |
 | Facilité de débogage | |
 | Facilité des tests | |
-### Django
+
+### Django (PYTHON)
 
 Django est un framework open-source pour les applications Web backend basé sur Python - l'un des meilleurs langages de développement Web. Ses principaux objectifs sont la simplicité, la flexibilité, la fiabilité et l'évolutivité. Django a son propre système de dénomination pour toutes les fonctions.
 
