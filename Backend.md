@@ -14,9 +14,9 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | | Node JS / Express | Symfony | Django | Flask | Ruby on Rails|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Language de programmation| Javascript| PHP | Python | Python | Ruby |
-| | | | | | |
-| | | | | | |
-| | | | | | |
+| Documentation | | | | | |
+| Taille de projet | | | | | |
+| Apprentissage | | | | | |
 | | | | | | |
 | | | | | | |
 | | | | | | |
