@@ -11,15 +11,15 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 
 ### Tableau récapitulatif
 
-| Node JS | Symfony | Django | Flask | Ruby on Rails|
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Javascript | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+| | Node JS | Symfony | Django | Flask | Ruby on Rails|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
 
 ###  Node JS (JS)
 
