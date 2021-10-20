@@ -23,7 +23,42 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 ## Autre technologie justification
 
 ### Flask
-
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| Fullstack JavaScript | Peu de documentation officielle|
+| Des performances optimales | Réduit les performances lors de la gestion de tâches informatiques lourdes |
+| Grande communautée ||
+| Gestionnaire de packages npm | |
+| Beaucoup d'outils pour le développement| |
+| Très proche du JS | |
+| Permet le multi plateforme | |
 ### Symfony
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| Fullstack JavaScript | Peu de documentation officielle|
+| Des performances optimales | Réduit les performances lors de la gestion de tâches informatiques lourdes |
+| Grande communautée ||
+| Gestionnaire de packages npm | |
+| Beaucoup d'outils pour le développement| |
+| Très proche du JS | |
+| Permet le multi plateforme | |
 ### Django
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| Fullstack JavaScript | Peu de documentation officielle|
+| Des performances optimales | Réduit les performances lors de la gestion de tâches informatiques lourdes |
+| Grande communautée ||
+| Gestionnaire de packages npm | |
+| Beaucoup d'outils pour le développement| |
+| Très proche du JS | |
+| Permet le multi plateforme | |
 ### Ruby on Rails
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| Fullstack JavaScript | Peu de documentation officielle|
+| Des performances optimales | Réduit les performances lors de la gestion de tâches informatiques lourdes |
+| Grande communautée ||
+| Gestionnaire de packages npm | |
+| Beaucoup d'outils pour le développement| |
+| Très proche du JS | |
+| Permet le multi plateforme | |
