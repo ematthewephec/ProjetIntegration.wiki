@@ -1,6 +1,8 @@
 
 ## Choix : Node JS
 
+!!!! A FINIR
+
 En ce qui concerne le backend du site web nous avons décidé d'utiliser le `nodeJS` car nous connaissons tous le langage `javascript` et donc la prise en main de NodeJs sera très simplifiée. De plus, NodeJs est très efficace en ce qui concerne le traitement de nombreuses requêtes simultanée et les gères très efficacement.
 
 Tout cela est due à sa conception asynchrone  qui permet d'éviter les attentes et d'ainsi lancer plusieurs requêtes en parallèles.
@@ -56,6 +58,8 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | | |
 |  | |
 ### Symfony (PHP)
+
+!!!! Paraphrasé
 
 Symfony est un puissant framework PHP utilisé pour développer des applications web ou des sites web complexes, voire haut de gamme. Symfony est un ensemble de composants (bundle) qui facilitent le développement web en réduisant de façon considérable le temps et l’effort requis pour créer des composants génériques.
 
