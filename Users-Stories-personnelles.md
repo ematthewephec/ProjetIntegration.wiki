@@ -84,6 +84,8 @@ Rem : par défaut un appel sera envoyé avec un affichage par défaut correspond
 
 ### **Maquette**
 
+![maquette](https://github.com/ematthewephec/ProjetIntegration/blob/US--hash-session/photos/US-08.PNG)
+
  # Gabriel Cruz
 
 **US- 5** : `Écran portable et connectivité USB (Gabrielle)`: En tant qu'utilisateur je souhaite que le produit possède une connectivité USB.
