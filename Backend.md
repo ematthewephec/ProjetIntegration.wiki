@@ -21,3 +21,9 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | Permet le multi plateforme | |
 
 ## Autre technologie justification
+
+### Flask
+
+### Symfony
+### Django
+### Ruby on Rails
