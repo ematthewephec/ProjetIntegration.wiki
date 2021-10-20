@@ -1,4 +1,6 @@
-# Node JS (JS)
+## Technologie
+
+###  Node JS (JS)
 
 En ce qui concerne le backend du site web nous avons décidé d'utiliser le `nodeJS` car nous connaissons tous le langage `javascript` et donc la prise en main de NodeJs sera très simplifiée. De plus, NodeJs est très efficace en ce qui concerne le traitement de nombreuses requêtes simultanée et les gères très efficacement.
 
@@ -20,7 +22,7 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | Très proche du JS | |
 | Permet le multi plateforme | |
 
-## Autre technologie justification
+
 
 ### Flask (PYTHON)
 | Avantages  | Inconvénients |
@@ -70,6 +72,8 @@ Django est un framework open-source pour les applications Web backend basé sur 
 | Beaucoup d'outils pour le développement| |
 | Très proche du JS | |
 | Permet le multi plateforme | |
+
+
 ### Ruby on Rails
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
@@ -80,3 +84,5 @@ Django est un framework open-source pour les applications Web backend basé sur 
 | Beaucoup d'outils pour le développement| |
 | Très proche du JS | |
 | Permet le multi plateforme | |
+
+## Choix : Node JS
