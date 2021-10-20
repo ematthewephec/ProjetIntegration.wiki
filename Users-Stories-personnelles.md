@@ -87,6 +87,7 @@ Rem : par défaut un appel sera envoyé avec un affichage par défaut correspond
 - Us responsive
 - extraction des données de la db
 - Création des graphique à partir des données
+- Affichages des graphiques
 ### **Maquette**
 
 ![maquette](https://github.com/ematthewephec/ProjetIntegration/blob/US--hash-session/photos/US-08.PNG)
