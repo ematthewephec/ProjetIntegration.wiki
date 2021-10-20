@@ -14,12 +14,13 @@ Pour finir, son intégration pour le mobile est très rapide grâce à react nat
 | C'est Open Source. |Requière une connaissance approfondie|
 | Rendu rapide |Très peu de documentation officielle|
 | Centré sur JS |Long à maitriser|
-| Le contenu est raférencable ||
+| Le contenu est référençable ||
 | Bonnes performances.| |
 | Utilisation du JSX qui permet de mixer l'HTML et le javascript | |
 | C'est un + sur le CV | |
 
 ## Material ui
+Nous avons utilisé Tkinter qui est une librairie Python. Certains d'entre nous l'ont déja expérimenter et dans notre utilisation nous utilisons des librairies Python ce qui facilite l'intégration notamment nous utilisons Python pour récupérer les informations nécéssaire comme le pourcentage de RAM, CPU,... utilisé
 
-
-## autre technologie justification
+Nous avons eu une autre alternative Kivy qui est aussi une librairie Python cependant le rendu des interfaces font assez ancien et minimaliste .
+Nous avons eu l'occasion de l'utiliser durant un cours de développement orienté Python. 
