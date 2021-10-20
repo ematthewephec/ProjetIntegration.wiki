@@ -11,7 +11,7 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 
 ### Tableau récapitulatif
 
-| | Node JS | Symfony | Django | Flask | Ruby on Rails|
+| | Node JS / Express | Symfony | Django | Flask | Ruby on Rails|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Language de programmation| Javascript| PHP | Python | Python | Ruby |
 | | | | | | |
