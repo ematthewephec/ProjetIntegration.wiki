@@ -20,4 +20,4 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | Très proche du JS | |
 | Permet le multi plateforme | |
 
-## autre technologie justification
+## Autre technologie justification
