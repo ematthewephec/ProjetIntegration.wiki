@@ -44,15 +44,12 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | Très proche du JS | |
 | Permet le multi plateforme | |
 ### Symfony (PHP)
-Symfony est un puissant framework PHP utilisé pour développer des applications web ou des sites web complexes, voire haut de gamme. Relativement simple d’accès, Symfony est un ensemble de composants (ou « bibliothèques ») qui facilitent le développement web en réduisant de façon considérable le temps et l’effort requis pour créer des composants génériques.
 
---------
-
+Symfony est un puissant framework PHP utilisé pour développer des applications web ou des sites web complexes, voire haut de gamme. Symfony est un ensemble de composants (bundle) qui facilitent le développement web en réduisant de façon considérable le temps et l’effort requis pour créer des composants génériques.
 
 Le framework PHP de Symfony se caractérise par une grande facilité d’utilisation grâce à sa méthode de programmation de type Ruby On Rails, sa conception propre et la lisibilité de son code. Symfony offre des aides Ajax (Javascript asynchrone et XML), des plugins ainsi qu’une interface de générateur d’admin, ce qui rend la programmation d’applications complètes vraiment accessible. Grâce à Symfony, les développeurs peuvent se concentrer sur la logique applicative sans perdre du temps à écrire des fichiers de configuration XML infinis.
 
 Symfony peut être utilisé pour construire des applications robustes dans un contexte d’entreprise, car il aide les développeurs web à tester, déboguer et documenter des projets, leur offrant ainsi un contrôle total sur la configuration et la personnalisation (de la structure des répertoires jusqu’aux bibliothèques étrangères).
-
 
 
 | Avantages  | Inconvénients |
@@ -64,6 +61,7 @@ Symfony peut être utilisé pour construire des applications robustes dans un co
 | extensibilité (nbr bundle)| |
 | Facilité de débogage | |
 | Facilité des tests | |
+| Communauté active | |
 
 ### Django (PYTHON)
 
