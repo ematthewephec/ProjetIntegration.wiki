@@ -83,6 +83,11 @@ Rem : par défaut un appel sera envoyé avec un affichage par défaut correspond
 - Création des graphique à partir des données : _Les données stockées dans le tableau vont permettre la création de graphique qui vont être builder grâce à différentes fonctions_
 - Affichages des graphiques :  _Les graphiques vont être disposer de façon que l’affichage soit responsive et que leur disposition soit logique_
 ### **Critères et sénarios de validation**
+#### Sénarios
+1. l'utilisateur va cliquer sur le filtre pour pouvoir sélectionner la période de temps voulu et enfin cliqué sur le bouton validé
+1. l'utilisateur va cliquer sur le filtre pour pouvoir sélectionner des ressources particulière et enfin cliqué sur le bouton validé
+1. l'utilisateur va cliquer sur le filtre pour pouvoir sélectionner des ressources particulière et un intervalle de temps et enfin cliqué sur le bouton validé
+1. l'utilisateur observe les ressources par défauts affichées 
 
 ### **Maquette**
 
