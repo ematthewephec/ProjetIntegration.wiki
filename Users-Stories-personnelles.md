@@ -95,6 +95,13 @@ Rem : par défaut un appel sera envoyé avec un affichage par défaut correspond
 1. test au niveau du bouton de appliqué : affiche bien les bonnes données sélectionné
 1. test au niveau de l'affichage des ressources : tout est bien présent
 1. autre test a définir ...
+#### Erreur Possible
+1. un délai trop important dans le refresh des données 
+1. appel trop lent jusqu'à la db
+1. donné manquante
+1. mise à jour système
+1. ...
+ 
 
 ### **Maquette**
 
