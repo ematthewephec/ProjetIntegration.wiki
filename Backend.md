@@ -33,27 +33,26 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | Très proche du JS | |
 | Permet le multi plateforme | |
 ### Symfony
+Symfony est un puissant framework PHP utilisé pour développer des applications web ou des sites web complexes, voire haut de gamme. Relativement simple d’accès, Symfony est un ensemble de composants (ou « bibliothèques ») qui facilitent le développement web en réduisant de façon considérable le temps et l’effort requis pour créer des composants génériques.
 
-puissant framework PHP, il offre une grande flexibilité.
+--------
 
-* une grande communauté derrière, de la documentation forum etc..
 
-* Facile pour les tests et débogage, grâce a un outil de Symfony qui apporte toutes les informations nécessaires, avec des détails précis.
+Le framework PHP de Symfony se caractérise par une grande facilité d’utilisation grâce à sa méthode de programmation de type Ruby On Rails, sa conception propre et la lisibilité de son code. Symfony offre des aides Ajax (Javascript asynchrone et XML), des plugins ainsi qu’une interface de générateur d’admin, ce qui rend la programmation d’applications complètes vraiment accessible. Grâce à Symfony, les développeurs peuvent se concentrer sur la logique applicative sans perdre du temps à écrire des fichiers de configuration XML infinis.
 
-* Bonne sécurité
+Symfony peut être utilisé pour construire des applications robustes dans un contexte d’entreprise, car il aide les développeurs web à tester, déboguer et documenter des projets, leur offrant ainsi un contrôle total sur la configuration et la personnalisation (de la structure des répertoires jusqu’aux bibliothèques étrangères).
 
-* Symfony répond parfaitement pour la création d'un site, utilisation des webservices, API
-à faire comparatif
+
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| Fullstack JavaScript | Peu de documentation officielle|
-| Des performances optimales | Réduit les performances lors de la gestion de tâches informatiques lourdes |
-| Grande communautée ||
-| Gestionnaire de packages npm | |
-| Beaucoup d'outils pour le développement| |
-| Très proche du JS | |
-| Permet le multi plateforme | |
+| Documentation complète et tuto officiel | apprentissage difficile|
+| Grandes performances | langage lourd |
+| Plus de flexibilité : Symfony est complètement configurable | destiné au gros projet|
+| Gestionnaire de packages npm et yarn | |
+| extensibilité (nbr bundle)| |
+| Facilité de débogage | |
+| Facilité des tests | |
 ### Django
 
 Django est un framework open-source pour les applications Web backend basé sur Python - l'un des meilleurs langages de développement Web. Ses principaux objectifs sont la simplicité, la flexibilité, la fiabilité et l'évolutivité. Django a son propre système de dénomination pour toutes les fonctions.
