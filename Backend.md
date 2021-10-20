@@ -13,7 +13,7 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 
 | | Node JS / Express | Symfony | Django | Flask | Ruby on Rails|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Language de programmation| Javascript| PHP | Python | Python | Ruby |
+| Langage de programmation| Javascript| PHP | Python | Python | Ruby |
 | Documentation | | | | | |
 | Taille de projet | | | | | |
 | Apprentissage | | | | | |
@@ -48,13 +48,13 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 ### Flask (PYTHON)
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| Fullstack JavaScript | Peu de documentation officielle|
-| Des performances optimales | Réduit les performances lors de la gestion de tâches informatiques lourdes |
-| Grande communautée ||
-| Gestionnaire de packages npm | |
-| Beaucoup d'outils pour le développement| |
-| Très proche du JS | |
-| Permet le multi plateforme | |
+|  | |
+|  |  |
+|  ||
+|  | |
+| | |
+| | |
+|  | |
 ### Symfony (PHP)
 
 Symfony est un puissant framework PHP utilisé pour développer des applications web ou des sites web complexes, voire haut de gamme. Symfony est un ensemble de composants (bundle) qui facilitent le développement web en réduisant de façon considérable le temps et l’effort requis pour créer des composants génériques.
@@ -77,29 +77,25 @@ Symfony peut être utilisé pour construire des applications robustes dans un co
 
 ### Django (PYTHON)
 
-Django est un framework open-source pour les applications Web backend basé sur Python - l'un des meilleurs langages de développement Web. Ses principaux objectifs sont la simplicité, la flexibilité, la fiabilité et l'évolutivité. Django a son propre système de dénomination pour toutes les fonctions.
 
-* langage python
-* Accélère le développement d’applications Web personnalisées
-* Prend en charge le modèle MVC
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| Fullstack JavaScript | Peu de documentation officielle|
-| Des performances optimales | Réduit les performances lors de la gestion de tâches informatiques lourdes |
-| Grande communautée ||
-| Gestionnaire de packages npm | |
-| Beaucoup d'outils pour le développement| |
-| Très proche du JS | |
-| Permet le multi plateforme | |
+|  | |
+|  |  |
+|  ||
+|  | |
+| | |
+| | |
+|  | |
 
 
 ### Ruby on Rails
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| Fullstack JavaScript | Peu de documentation officielle|
-| Des performances optimales | Réduit les performances lors de la gestion de tâches informatiques lourdes |
-| Grande communautée ||
-| Gestionnaire de packages npm | |
-| Beaucoup d'outils pour le développement| |
-| Très proche du JS | |
-| Permet le multi plateforme | |
+|  | |
+|  |  |
+|  ||
+|  | |
+| | |
+| | |
+|  | |
