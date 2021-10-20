@@ -55,6 +55,12 @@ puissant framework PHP, il offre une grande flexibilité.
 | Très proche du JS | |
 | Permet le multi plateforme | |
 ### Django
+
+Django est un framework open-source pour les applications Web backend basé sur Python - l'un des meilleurs langages de développement Web. Ses principaux objectifs sont la simplicité, la flexibilité, la fiabilité et l'évolutivité. Django a son propre système de dénomination pour toutes les fonctions.
+
+* langage python
+* Accélère le développement d’applications Web personnalisées
+* Prend en charge le modèle MVC
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
 | Fullstack JavaScript | Peu de documentation officielle|
