@@ -33,6 +33,18 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 | Très proche du JS | |
 | Permet le multi plateforme | |
 ### Symfony
+
+puissant framework PHP, il offre une grande flexibilité.
+
+* une grande communauté derrière, de la documentation forum etc..
+
+* Facile pour les tests et débogage, grâce a un outil de Symfony qui apporte toutes les informations nécessaires, avec des détails précis.
+
+* Bonne sécurité
+
+* Symfony répond parfaitement pour la création d'un site, utilisation des webservices, API
+à faire comparatif
+
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
 | Fullstack JavaScript | Peu de documentation officielle|
