@@ -11,6 +11,16 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 
 ### Tableau récapitulatif
 
+| Node JS | Symfony | Django | Flask | Ruby on Rails|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
 ###  Node JS (JS)
 
 En ce qui concerne le backend du site web nous avons décidé d'utiliser le `nodeJS` car nous connaissons tous le langage `javascript` et donc la prise en main de NodeJs sera très simplifiée. De plus, NodeJs est très efficace en ce qui concerne le traitement de nombreuses requêtes simultanée et les gères très efficacement.
