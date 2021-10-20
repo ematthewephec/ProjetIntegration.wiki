@@ -58,7 +58,7 @@ En tant que user je pousse sur le bouton afin de naviguer a Travers les pages
 
 - **US- 3** : `Rapport d’utilisation des ressources (Louis)`: En tant qu'utilisateur je souhaite obtenir des rapports d’utilisation de ressources de mes précédentes utilisations.
 
-### description 
+### Description 
 
 Cette User Storrie consiste en l'affichage d'un rapport global des ressources d'un pc sur une période donnée, ces ressources pouvant affichée à partir d'un filtre. Ce rapport se trouvera dans l'onglet principale du site web et seras donc facilement accessible. le rapport peut s'atteler au maximum sur 10 jours. Il permet à l'utilisateur d'avoir un bon récapitulatif d'utilisation et peut aussi lui permettre de déceler certain problème. Différent graphiques seront affichés dépendant les choix fait par l’utilisateur (graphique en bâtonnet, circulaire, en camembert, …)
 
@@ -75,19 +75,13 @@ le type d'utilisateur : Client lambda de l'application
 
 Rem : par défaut un appel sera envoyé avec un affichage par défaut correspondant au dernière utilisation de l’utilisateur
 
-2. L’affichage des ressources sélectionnées sur une période 
-     -  Récupération des données: _Les données reçu vont être stocker dans un tableau et seront divisées par resources et trié sur une période_
-
-     -  Création des graphiques: _Les données stockées dans le tableau vont permettre la création de graphique qui vont être builder grâce à différentes fonctions_
-
-     -  disposition des graphiques: _Les graphiques vont être disposer de façon que l’affichage soit responsive et que leur disposition soit logique_
 ### **Technical task**
 
 - Création d'un filtre avec 2 paramètres à prendre en compte (Intervalle de temps, choix des ressources à afficher
-- Us responsive
-- extraction des données de la db
-- Création des graphique à partir des données
-- Affichages des graphiques
+- Us responsive : _affichage sur tout type de taille de fenêtre_
+- extraction des données de la db : _Les données reçu vont être stocker dans un tableau et seront divisées par resources et trié sur une période_
+- Création des graphique à partir des données : _Les données stockées dans le tableau vont permettre la création de graphique qui vont être builder grâce à différentes fonctions_
+- Affichages des graphiques :  _Les graphiques vont être disposer de façon que l’affichage soit responsive et que leur disposition soit logique_
 ### **Maquette**
 
 ![maquette](https://github.com/ematthewephec/ProjetIntegration/blob/US--hash-session/photos/US-08.PNG)
