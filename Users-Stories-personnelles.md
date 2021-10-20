@@ -89,6 +89,12 @@ Rem : par défaut un appel sera envoyé avec un affichage par défaut correspond
 1. l'utilisateur va cliquer sur le filtre pour pouvoir sélectionner des ressources particulière et un intervalle de temps et enfin cliqué sur le bouton validé
 1. l'utilisateur observe les ressources par défauts affichées 
 
+#### Test
+1. test au niveau du filtre :  si la récupération des données fonctionne bien
+1. test au niveau du bouton de appliqué : affiche bien les bonnes données sélectionné
+1. test au niveau de l'affichage des ressources : tout est bien présent
+1. autre test a définir ...
+
 ### **Maquette**
 
 ![maquette](https://github.com/ematthewephec/ProjetIntegration/blob/US--hash-session/photos/US-08.PNG)
