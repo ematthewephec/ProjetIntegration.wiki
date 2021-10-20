@@ -82,6 +82,7 @@ Rem : par défaut un appel sera envoyé avec un affichage par défaut correspond
 - extraction des données de la db : _Les données reçu vont être stocker dans un tableau et seront divisées par resources et trié sur une période_
 - Création des graphique à partir des données : _Les données stockées dans le tableau vont permettre la création de graphique qui vont être builder grâce à différentes fonctions_
 - Affichages des graphiques :  _Les graphiques vont être disposer de façon que l’affichage soit responsive et que leur disposition soit logique_
+- le refresh des données :  _création de boucle qui permette l'affichage en continue des données reçu dans la db_
 ### **Critères et sénarios de validation**
 #### Sénarios
 1. l'utilisateur va cliquer sur le filtre pour pouvoir sélectionner la période de temps voulu et enfin cliqué sur le bouton validé
