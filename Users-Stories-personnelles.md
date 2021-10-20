@@ -84,6 +84,11 @@ Rem : par défaut un appel sera envoyé avec un affichage par défaut correspond
 - Affichages des graphiques :  _Les graphiques vont être disposer de façon que l’affichage soit responsive et que leur disposition soit logique_
 - le refresh des données :  _création de boucle qui permette l'affichage en continue des données reçu dans la db_
 ### **Critères et sénarios de validation**
+#### critère de validation 
+- Présence du filtre avec les 2 choix 
+- App responsive 
+- Récupération des données en real time
+
 #### Sénarios
 1. l'utilisateur va cliquer sur le filtre pour pouvoir sélectionner la période de temps voulu et enfin cliqué sur le bouton validé
 1. l'utilisateur va cliquer sur le filtre pour pouvoir sélectionner des ressources particulière et enfin cliqué sur le bouton validé
