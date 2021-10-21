@@ -32,9 +32,9 @@
 
 # Sprints
 
-* [Spring 1](https://github.com/ematthewephec/ProjetIntegration/wiki/Spring-1)
-* [Spring 2](https://github.com/ematthewephec/ProjetIntegration/wiki/Spring-2)
-* [Spring 3](https://github.com/ematthewephec/ProjetIntegration/wiki/Spring-3)
+* [Sprint 1](https://github.com/ematthewephec/ProjetIntegration/wiki/Spring-1)
+* [Sprint 2](https://github.com/ematthewephec/ProjetIntegration/wiki/Spring-2)
+* [Sprint 3](https://github.com/ematthewephec/ProjetIntegration/wiki/Spring-3)
 
 # Organisations et groupes
 
