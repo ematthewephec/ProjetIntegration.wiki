@@ -7,7 +7,7 @@ Il est facile à apprendre en raison de sa simplicité au niveau de la syntaxe e
 Pour finir, son intégration pour le mobile est très rapide grâce à react native.
 
 
-## Avantages et Inconvénients 
+### Avantages et Inconvénients 
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
