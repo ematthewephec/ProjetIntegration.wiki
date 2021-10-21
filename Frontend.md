@@ -19,6 +19,8 @@ Pour finir, son intégration pour le mobile est très rapide grâce à react nat
 | Utilisation du JSX qui permet de mixer l'HTML et le javascript | |
 | C'est un + sur le CV | |
 
+## Angular 
+## Vue 
 ## Material UI
 Nous avons utilisé Tkinter qui est une librairie Python. Certains d'entre nous l'ont déja expérimenter et dans notre utilisation nous utilisons des librairies Python ce qui facilite l'intégration notamment nous utilisons Python pour récupérer les informations nécéssaire comme le pourcentage de RAM, CPU,... utilisé
 
