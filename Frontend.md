@@ -35,3 +35,7 @@ Nous avons utilisé Tkinter qui est une librairie Python. Certains d'entre nous 
 
 Nous avons eu une autre alternative Kivy qui est aussi une librairie Python cependant le rendu des interfaces font assez ancien et minimaliste .
 Nous avons eu l'occasion de l'utiliser durant un cours de développement orienté Python. 
+### Avantages et Inconvénients
+
+## Boostrap 
+### Avantages et Inconvénients
