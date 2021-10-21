@@ -24,9 +24,38 @@ Ensuite, nous avons réfléchis à utiliser `MySQL` mais comme ce dernier n'est 
 
 ### Avantages et Inconvénients
 
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+
 ## MYSQL
 
 ### Avantages et Inconvénients
 
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 ## Mongo DB
 ### Avantages et Inconvénients
+
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
