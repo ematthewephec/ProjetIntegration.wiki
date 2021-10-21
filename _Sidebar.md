@@ -48,6 +48,8 @@
 * [FrontEnd](https://github.com/ematthewephec/ProjetIntegration/wiki/Frontend)
 * [Base de données](https://github.com/ematthewephec/ProjetIntegration/wiki/Base-de-donn%C3%A9es)
 * [Electronique](https://github.com/ematthewephec/ProjetIntegration/wiki/Electronique)
+* [Backend App](https://github.com/ematthewephec/ProjetIntegration/wiki/Technologie-application-backend)
+* [Frontend App]()
 
 # Architecture / Schémas
 
