@@ -1,7 +1,6 @@
 
 ## Choix : Node JS
 
-!!!! A FINIR
 
 En ce qui concerne le backend du site web nous avons décidé d'utiliser le `nodeJS` car nous connaissons tous le langage `javascript` et donc la prise en main de NodeJs sera très simplifiée. De plus, NodeJs est très efficace en ce qui concerne le traitement de nombreuses requêtes simultanée et les gères très efficacement.
 
@@ -48,18 +47,20 @@ Finalement, nous pouvons considérer que cette technologie est "fiable" car elle
 
 
 ### Flask (PYTHON)
+
+Flask est un micro framework open-source de développement web en Python. Il est classé comme microframework car il est très léger.3 Flask a pour objectif de garder un noyau simple mais extensible. Il n'intègre pas de système d'authentification, pas de couche d'abstraction de base de données, ni d'outil de validation de formulaires. Cependant, de nombreuses extensions permettent d'ajouter facilement des fonctionnalités.4 Il est distribué sous licence BSD5.
+
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-|  | |
-|  |  |
-|  ||
-|  | |
 | | |
 | | |
-|  | |
+| | |
+| | |
+| | |
+| | |
+| | |
 ### Symfony (PHP)
 
-!!!! Paraphrasé
 
 Symfony est un puissant framework PHP utilisé pour développer des applications web ou des sites web complexes, voire haut de gamme. Symfony est un ensemble de composants (bundle) qui facilitent le développement web en réduisant de façon considérable le temps et l’effort requis pour créer des composants génériques.
 
@@ -81,25 +82,31 @@ Symfony peut être utilisé pour construire des applications robustes dans un co
 
 ### Django (PYTHON)
 
+Django est un framework python open-source consacré au développement web 2.0 . Les concepteurs de Django lui ont attribué le slogan suivant: " Le framework web pour les perfectionnistes sous pression ". Il est donc clairement orienté pour les développeurs ayant comme besoin de produire un projet solide rapidement et sans surprise ... c'est à dire à tous les développeurs !
+
+Comme il est toujours compliqué de partir de rien, Django vous propose une base de projet solide. Django est donc une belle boîte à outils qui aide et oriente le développeur dans la construction de ses projets.
+
+Pour la petite histoire Django a vu le jour en 2003 et a été publié sous licence BSD en juillet 2005.
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-|  | |
-|  |  |
-|  ||
-|  | |
 | | |
 | | |
-|  | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 
 ### Ruby on Rails
+
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-|  | |
-|  |  |
-|  ||
-|  | |
 | | |
 | | |
-|  | |
+| | |
+| | |
+| | |
+| | |
+| | |
