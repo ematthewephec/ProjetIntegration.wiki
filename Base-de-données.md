@@ -22,6 +22,10 @@ Ensuite, nous avons réfléchis à utiliser `MySQL` mais comme ce dernier n'est 
 # Technologie 
 ## Maria DB
 
+MariaDB est un système de gestion de base de données relationnelle (SGBDR) open source qui constitue une solution de remplacement compatible avec la technologie très répandue des bases de données MySQL. Ce système a été créé sous la forme d'un dérivé logiciel (fork) de MySQL par les développeurs ayant joué un rôle essentiel dans la création de la base d'origine ; ils ont conçu MariaDB en 2009 en réaction à l'acquisition de MySQL par Oracle Corp.
+
+MariaDB repose sur SQL et prend en charge le traitement de données selon le modèle ACID, c'est-à-dire avec garantie d'atomicité, de cohérence, d'isolation et de durabilité des transactions. Entre autres fonctionnalités, la base de données prend en charge les API JSON, la réplication parallèle des données et de nombreux moteurs de stockage, dont InnoDB, MyRocks, Spider, Aria, TokuDB, Cassandra et MariaDB ColumnStore.
+
 ### Avantages et Inconvénients
 
 | Avantages  | Inconvénients |
@@ -36,6 +40,9 @@ Ensuite, nous avons réfléchis à utiliser `MySQL` mais comme ce dernier n'est 
 
 ## MYSQL
 
+Parmi ces logiciels, l’un des plus populaires est MySQL. Il fut développé en 1994 par l’entreprise suédoise MySQL AB. En 2008, MySQL AB fut intégralement acquise par l’entreprise américaine Sun Microsystems. Puis, en 2010, Oracle acquit à son tour Sun Microsystems.
+
+Le système MySQL présente plusieurs particularités. Tout d’abord, il s’agit d’un logiciel Open Source utilisable librement et modifiable à volonté. N’importe qui peut l’installer et personnaliser le code source pour répondre à ses besoins spécifiques.
 ### Avantages et Inconvénients
 
 | Avantages  | Inconvénients |
@@ -48,6 +55,8 @@ Ensuite, nous avons réfléchis à utiliser `MySQL` mais comme ce dernier n'est 
 | | |
 | | |
 ## Mongo DB
+MongoDB (de l'anglais humongous qui peut être traduit par « énorme ») est un système de gestion de base de données orienté documents, répartissable sur un nombre quelconque d'ordinateurs et ne nécessitant pas de schéma prédéfini des données. Il est écrit en C++. Le serveur et les outils sont distribués sous licence SSPL, les pilotes sous licence Apache et la documentation sous licence Creative Commons4. Il fait partie de la mouvance NoSQL.
+
 ### Avantages et Inconvénients
 
 | Avantages  | Inconvénients |
