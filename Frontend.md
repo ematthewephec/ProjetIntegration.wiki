@@ -25,10 +25,29 @@ Pour finir, son intégration pour le mobile est très rapide grâce à react nat
 ## Angular 
 
 ### Avantages et Inconvénients
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 ## Vue 
 
 ### Avantages et Inconvénients
+
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 ## Material UI
 Nous avons utilisé Tkinter qui est une librairie Python. Certains d'entre nous l'ont déja expérimenter et dans notre utilisation nous utilisons des librairies Python ce qui facilite l'intégration notamment nous utilisons Python pour récupérer les informations nécéssaire comme le pourcentage de RAM, CPU,... utilisé
@@ -37,5 +56,25 @@ Nous avons eu une autre alternative Kivy qui est aussi une librairie Python cepe
 Nous avons eu l'occasion de l'utiliser durant un cours de développement orienté Python. 
 ### Avantages et Inconvénients
 
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+
 ## Boostrap 
 ### Avantages et Inconvénients
+
+| Avantages  | Inconvénients |
+| ------------- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
