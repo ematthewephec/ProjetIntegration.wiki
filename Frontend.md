@@ -23,7 +23,13 @@ Pour finir, son intégration pour le mobile est très rapide grâce à react nat
 | C'est un + sur le CV | |
 
 ## Angular 
+
+### Avantages et Inconvénients
+
 ## Vue 
+
+### Avantages et Inconvénients
+
 ## Material UI
 Nous avons utilisé Tkinter qui est une librairie Python. Certains d'entre nous l'ont déja expérimenter et dans notre utilisation nous utilisons des librairies Python ce qui facilite l'intégration notamment nous utilisons Python pour récupérer les informations nécéssaire comme le pourcentage de RAM, CPU,... utilisé
 
