@@ -26,6 +26,9 @@
 * https://www.affde.com/fr/pros-and-cons-of-django-web-framework-for-app-development.html
 * https://www.codeur.com/blog/ruby-on-rails-developpement-web/
 * https://mobiskill.fr/blog/conseils-emploi-tech/quest-ce-que-ruby-on-rails-et-pourquoi-lutiliser-en-2021/
+* https://www.javatpoint.com/pros-and-cons-of-react
+* https://www.koombea.com/blog/react-pros-and-cons-what-are-the-advantages-and-disadvantages-of-reactjs/
+* https://www.altexsoft.com/blog/engineering/the-good-and-the-bad-of-reactjs-and-react-native/
 
 ### Choix des linter
 
