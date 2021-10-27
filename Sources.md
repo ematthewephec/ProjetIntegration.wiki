@@ -9,3 +9,7 @@
 * https://leblogducodeur.fr/les-requetes-http-avec-python/
 * https://www.bogotobogo.com/python/Multithread/python_multithreading_Daemon_join_method_threads.php
 * https://github.com/BennyCarbajal/PyTherm
+
+### Python to DB
+* https://mariadb.com/resources/blog/how-to-connect-python-programs-to-mariadb/
+* https://mariadb.com/docs/clients/mariadb-connectors/connector-python/
