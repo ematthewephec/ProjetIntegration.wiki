@@ -52,7 +52,6 @@ Flask est un micro framework open-source de développement web en Python. on l'a
 
 ### Symfony (PHP)
 
-
 Symfony est un puissant framework PHP utilisé pour développer des applications web ou des sites web complexes, voire haut de gamme.
 Il intègre notamment des générateurs de code, une barre d’outils pour le débogage web ou encore un serveur intégré pour démarrer le développement rapidement . Symfony offre également des aides Ajax, des plugins ainsi qu’une interface de générateur d’admin, ce qui rend la programmation d’applications complètes vraiment accessible.
 
@@ -70,33 +69,29 @@ De plus il peut également servir afin de développer des applications robustes 
 
 ### Django (PYTHON)
 
-Django est un framework python open-source consacré au développement web 2.0 . Les concepteurs de Django lui ont attribué le slogan suivant: " Le framework web pour les perfectionnistes sous pression ". Il est donc clairement orienté pour les développeurs ayant comme besoin de produire un projet solide rapidement et sans surprise ... c'est à dire à tous les développeurs !
+Django est un framework python open-source consacré au développement web et permet aux développeurs de produire un projet solide rapidement.
 
-Comme il est toujours compliqué de partir de rien, Django vous propose une base de projet solide. Django est donc une belle boîte à outils qui aide et oriente le développeur dans la construction de ses projets.
+Comme il est toujours compliqué de partir de rien, Django vous propose une base de projet solide. Django est donc une belle boîte à outils qui aide et oriente le développeur dans la construction de ses projets. De plus, des fonctions de sécurité intégrées permettent aux développeurs de protéger leurs applications web contre une variété de d'attaque (cross-site scripting et injection SQL).
 
 Pour la petite histoire Django a vu le jour en 2003 et a été publié sous licence BSD en juillet 2005.
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Language Python | Utilisé pour les grand projets |
+| Application personnalisé | Difficulté d'apprentissage |
+| Fonction de sécurité | |
+| Grande communauté | |
+| Créer des API web | |
 
 
 ### Ruby on Rails
 
-Ruby on Rails, également appelé RoR ou Rails, est un framework web libre écrit en Ruby. Il suit le motif de conception modèle-vue-contrôleur (MVC). Il propose une structure qui permet de développer rapidement et intuitivement. Cependant, il impose un grand niveau d'abstraction dans la programmation qui apporte en contrepartie l'économie d'écrire soi-même la plupart des routines obligatoires d'une application web.
+Ruby on Rails, également appelé RoR ou Rails, est un framework web libre écrit en langage Ruby. Il propose une structure qui permet de développer rapidement et intuitivement. Cependant, il impose un grand niveau d'abstraction dans la programmation qui apporte en contrepartie l'économie d'écrire soi-même la plupart des routines obligatoires d'une application web.
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Open source | Faible vitesse d'exécution |
+| Populaire | Documentation |
+| Langage intuitif et souple | Support des hébergeurs |
+| Code lisible | |
+| Test facile | |
