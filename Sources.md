@@ -1,4 +1,4 @@
-## bibliographie 
+# bibliographie 
 
 * https://en.wikipedia.org/wiki/Time_series_database
 * https://fr.wikipedia.org/wiki/InfluxDB#Aper%C3%A7u_technique
@@ -17,3 +17,12 @@
 ### Python to DB
 * https://mariadb.com/resources/blog/how-to-connect-python-programs-to-mariadb/
 * https://mariadb.com/docs/clients/mariadb-connectors/connector-python/
+
+### Choix des technologies
+
+* https://blog.axopen.com/2021/04/symfony-php-framework-choix-developpement-web/
+* https://waytolearnx.com/2020/02/cest-quoi-django-avantages-et-inconvenients.html
+* https://stationspatiale.com/articles/developpeur-django-freelance/
+* https://www.affde.com/fr/pros-and-cons-of-django-web-framework-for-app-development.html
+* codeur.com/blog/ruby-on-rails-developpement-web/
+* https://mobiskill.fr/blog/conseils-emploi-tech/quest-ce-que-ruby-on-rails-et-pourquoi-lutiliser-en-2021/
