@@ -31,3 +31,8 @@
 
 * https://pylint.pycqa.org/en/latest/user_guide/options.html
 * https://eslint.org/docs/rules/
+
+### Tests
+
+* https://www.postman.com/
+* https://www.cypress.io/
