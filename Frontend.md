@@ -2,12 +2,6 @@
 
 ## React
 
-[--Source 1--](https://www.javatpoint.com/pros-and-cons-of-react)
-
-[--Source 2--](https://www.koombea.com/blog/react-pros-and-cons-what-are-the-advantages-and-disadvantages-of-reactjs/)
-
-[--Source 3--](https://www.altexsoft.com/blog/engineering/the-good-and-the-bad-of-reactjs-and-react-native/)
-
 ### Description
 ReactJS is a Javascript library responsible for the user interface (view layer) of mobile and web apps. It has been developed to be highly dynamic and responsive to user input, making it a popular framework for software development. 
 
