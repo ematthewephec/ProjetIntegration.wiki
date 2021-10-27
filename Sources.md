@@ -9,6 +9,10 @@
 * https://leblogducodeur.fr/les-requetes-http-avec-python/
 * https://www.bogotobogo.com/python/Multithread/python_multithreading_Daemon_join_method_threads.php
 * https://github.com/BennyCarbajal/PyTherm
+* https://docs.python.org/3/library/platform.html
+* https://python.plainenglish.io/test-internet-connection-speed-using-python-3a1b5a84028
+* https://pypi.org/project/speedtest-cli/
+
 
 ### Python to DB
 * https://mariadb.com/resources/blog/how-to-connect-python-programs-to-mariadb/
