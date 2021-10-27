@@ -24,5 +24,5 @@
 * https://waytolearnx.com/2020/02/cest-quoi-django-avantages-et-inconvenients.html
 * https://stationspatiale.com/articles/developpeur-django-freelance/
 * https://www.affde.com/fr/pros-and-cons-of-django-web-framework-for-app-development.html
-* codeur.com/blog/ruby-on-rails-developpement-web/
+* https://www.codeur.com/blog/ruby-on-rails-developpement-web/
 * https://mobiskill.fr/blog/conseils-emploi-tech/quest-ce-que-ruby-on-rails-et-pourquoi-lutiliser-en-2021/
