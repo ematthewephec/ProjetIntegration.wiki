@@ -1,9 +1,4 @@
-
 # Choix de la technologie
-
-<hr>
-
-# Website
 
 ## React
 
@@ -101,25 +96,6 @@ Vue is used by web developers to create user interfaces for web-based and hybrid
 
 Bootstrap est une collection d'outils utiles à la création du design (graphisme, animation et interactions avec la page dans le navigateur, etc.) de sites et d'applications web. C'est un ensemble qui contient des codes HTML et CSS, des formulaires, boutons, outils de navigation et autres éléments interactifs, ainsi que des extensions JavaScript en option. C'est l'un des projets les plus populaires sur la plate-forme de gestion de développement GitHub.
 
-### Avantages et Inconvénients
-
-| Avantages  | Inconvénients |
-| ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-
-# Application 
-
-## Material UI
-Nous avons utilisé Tkinter qui est une librairie Python. Certains d'entre nous l'ont déja expérimenter et dans notre utilisation nous utilisons des librairies Python ce qui facilite l'intégration notamment nous utilisons Python pour récupérer les informations nécéssaire comme le pourcentage de RAM, CPU,... utilisé
-
-Nous avons eu une autre alternative Kivy qui est aussi une librairie Python cependant le rendu des interfaces font assez ancien et minimaliste .
-Nous avons eu l'occasion de l'utiliser durant un cours de développement orienté Python. 
 ### Avantages et Inconvénients
 
 | Avantages  | Inconvénients |
