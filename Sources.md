@@ -26,3 +26,8 @@
 * https://www.affde.com/fr/pros-and-cons-of-django-web-framework-for-app-development.html
 * https://www.codeur.com/blog/ruby-on-rails-developpement-web/
 * https://mobiskill.fr/blog/conseils-emploi-tech/quest-ce-que-ruby-on-rails-et-pourquoi-lutiliser-en-2021/
+
+### Choix des linter
+
+* https://pylint.pycqa.org/en/latest/user_guide/options.html
+* https://eslint.org/docs/rules/
