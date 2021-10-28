@@ -31,3 +31,15 @@ Suite à beaucoup d'imprévus durant ce sprint nous avons pus effectuer les réu
 * Et le jeudi matin à L’Ephec.
 
 responsable:  Gabriel 
+
+# Sprint review.
+Durant la démonstration de ce sprint, nous avons montrés la connexion ainsi que l'inscription sur le site web. Nous avons également montrer le premier jet de l'application ainsi que les différents tests qui seront effectuer. Finalement, nous avons fais la démonstration du bouton poussoir qui permettra de changer les informations affichées sur l'écran externe.
+
+Responsable : Francois
+
+# Sprint rétrospective.
+
+Dans l’ensemble, les tâches techniques et user stories que nous avions définis lors du scrum planning ont toutes étés réalisé. Cependant, nous allons devoir effectuer un petit changement en ce qui concerne l'application. Nous allons devoir faire un backend qui effectuera les tests et qui pourra tourner indépendamment du frontend qui lui s'occupera uniquement de l'affichage de quelques informations et d'informer l'utilisateur si l'écran externe est connecté ou non à son ordinateur.
+
+
+Responsable : Louis
