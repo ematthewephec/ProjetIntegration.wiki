@@ -3,9 +3,9 @@
 ## React
 
 ### Description
-ReactJS is a Javascript library responsible for the user interface (view layer) of mobile and web apps. It has been developed to be highly dynamic and responsive to user input, making it a popular framework for software development. 
+ReactJS est une bibliothèque Javascript responsable de l'interface utilisateur (view layer) des applications mobiles et Web. Elle a été développée pour être hautement dynamique et réactive aux entrées de l'utilisateur, ce qui en fait un cadre populaire pour le développement de logiciels. 
 
-React has essential features that work well with web development nowadays, mainly reusable components and the virtual DOM. First, each React component has its own unique functionalities, making it versatile and flexible, allowing users to implement them in different ways inside a project. Second, DOM manipulation is imperative to modern web development. Having a virtual DOM meant that developers no longer need to refresh pages whenever UI elements change, and React uses this to improve memory and efficiency.
+React possède des caractéristiques essentielles qui fonctionnent bien avec le développement web de nos jours, principalement les composants réutilisables et le DOM virtuel. Premièrement, chaque composant React possède ses propres fonctionnalités uniques, ce qui le rend polyvalent et flexible, permettant aux utilisateurs de les mettre en œuvre de différentes manières au sein d'un projet. Deuxièmement, la manipulation du DOM est impérative pour le développement web moderne. Grâce au DOM virtuel, les développeurs n'ont plus besoin de rafraîchir les pages à chaque fois que les éléments de l'interface utilisateur changent, et React l'utilise pour améliorer la mémoire et l'efficacité.
 
 
 ### Avantages et Inconvénients 
