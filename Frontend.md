@@ -64,9 +64,9 @@ Cependant, le framework est assez complexe et nécessite beaucoup de temps et de
 
 ### Description
 
-Vue.js is a progressive framework for building single-page applications. Developed for Javascript, it has been designed to be responsive and easy to use with other libraries focused on the view layer. The brainchild of Evan You, he initially developed the framework as a lightweight version of Angular, using the latter's best features such as data binding and making it less performance-heavy. At its core, Vue handles the UI of a website, but it can be used with other frameworks. 
+Vue.js est un framework progressif permettant de créer des applications monopages. Développé pour Javascript, il a été conçu pour être réactif et facile à utiliser avec d'autres bibliothèques axées sur la couche de vue. Evan You a initialement développé ce framework comme une version allégée d'Angular, en utilisant les meilleures fonctionnalités de ce dernier, comme la liaison de données, et en le rendant moins gourmand en performances. À la base, Vue gère l'interface utilisateur d'un site Web, mais il peut être utilisé avec d'autres frameworks. 
 
-Vue is used by web developers to create user interfaces for web-based and hybrid mobile applications. It combines both React and Angular features, and brings it with simple, efficient design.
+Vue est utilisé par les développeurs web pour créer des interfaces utilisateur pour les applications web et mobiles hybrides. Il combine à la fois les fonctionnalités de React et d'Angular, et les apporte avec un design simple et efficace.
 
 ### Avantages et Inconvénients
 
@@ -93,7 +93,7 @@ Vue is used by web developers to create user interfaces for web-based and hybrid
 
 ### Description
 
-At its core, Bootstrap is a large toolkit of handy and reusable code written in HTML, CSS, and Javascript. However, it's also a framework for frontend development that allows programmers to build fully responsive websites. The framework has been designed to minimize code writing and maximizing webpage designing.
+À la base, Bootstrap est une grande boîte à outils de code pratique et réutilisable écrit en HTML, CSS et Javascript. Cependant, il s'agit également d'un cadre de développement frontal qui permet aux programmeurs de créer des sites Web entièrement réactifs. Le cadre a été conçu pour minimiser l'écriture de code et maximiser la conception de pages Web.
 
 ### Avantages et Inconvénients
 
