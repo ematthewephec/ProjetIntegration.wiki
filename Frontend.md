@@ -83,21 +83,25 @@ Vue is used by web developers to create user interfaces for web-based and hybrid
 ## Bootstrap 
 
 [--Source 1--](https://skat.tf/pros-cons-bootstrap-web-development/)
+
 [--Source 2--](https://bootstrapcreative.com/pros-cons-using-bootstrap-web-development/)
 
+[--Source 3--](https://careerfoundry.com/en/blog/web-development/what-is-bootstrap-a-beginners-guide/)
+
+[--Source 4--](https://www.toptal.com/front-end/what-is-bootstrap-a-short-tutorial-on-the-what-why-and-how)
 
 ### Description
 
-Bootstrap est une collection d'outils utiles à la création du design (graphisme, animation et interactions avec la page dans le navigateur, etc.) de sites et d'applications web. C'est un ensemble qui contient des codes HTML et CSS, des formulaires, boutons, outils de navigation et autres éléments interactifs, ainsi que des extensions JavaScript en option. C'est l'un des projets les plus populaires sur la plate-forme de gestion de développement GitHub.
+At its core, Bootstrap is a large toolkit of handy and reusable code written in HTML, CSS, and Javascript. However, it's also a framework for frontend development that allows programmers to build fully responsive websites. The framework has been designed to minimize code writing and maximizing webpage designing.
 
 ### Avantages et Inconvénients
 
-| Avantages  | Inconvénients |
+| Avantages | Inconvénients |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Responsive grid and images | Confusing syntax |
+| Components | Large file size |
+| Extensive documentation | Risk of not learning code |
+| Integrated to Javascript | Every Bootstrap Website looks similar |
+| Customizable | Learning curve |
+| Encourages Consistency | Can require a lot of style overrides |
+| Helps avoid cross-browser bugs | |
