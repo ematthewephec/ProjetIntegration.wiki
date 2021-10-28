@@ -26,8 +26,8 @@ Total : 31 heures
 # Daily Scrum Meeting 
 
 Suite à beaucoup d'imprévus durant ce sprint nous avons pus effectuer les réunions suivantes : 
-Le premier sur discord tous les lundi à 13h 
-Le second, le mercredi vers 16h
-Et le jeudi matin à L’Ephec.
+* Le premier sur discord tous les lundi à 13h 
+* Le second, le mercredi vers 16h
+* Et le jeudi matin à L’Ephec.
 
 responsable:  Gabriel 
