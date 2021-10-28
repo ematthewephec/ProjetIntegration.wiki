@@ -33,13 +33,14 @@ Pour finir, son intégration pour le mobile est très rapide grâce à react nat
 [--Source 2--](https://www.greycampus.com/blog/programming/good-and-bad-of-angular-development)
 
 ### Description
-Angular is an open-source platform from Google used to build user interfaces (website front-end). Its main benefit was to transform HTML-based documents into responsive and dynamic content, allowing the existence of single-page applications. It is currently one of the most popular front-end web development frameworks used today.
+Angular est une plateforme open-source de Google utilisée pour construire des interfaces utilisateur (front-end des sites web). Son principal avantage était de transformer les documents basés sur HTML en contenu réactif et dynamique, permettant l'existence d'applications à page unique. Il s'agit actuellement de l'un des cadres de développement web front-end les plus populaires utilisés aujourd'hui.
 
-Angular forms a part of the "MEAN stack" : a group of software development tools and frameworks (MongoDB, Express, Angular, Node.js) that cover major development aspects.
+Angular fait partie de la "MEAN stack" : un groupe d'outils et de cadres de développement logiciel (MongoDB, Express, Angular, Node.js) qui couvre les principaux aspects du développement.
 
-The basic building blocks of Angular is NGModules, providing all core functionalities for users while they develop their applications. These modules define the core of the applications. Angular also stands out for its two-way data binding, where any changes to the DOM is immediately reflected in the application and vice-versa. This means that developers are no longer required to reload the the page manually.
+Les modules de base d'Angular sont les NGModules, qui fournissent toutes les fonctionnalités essentielles aux utilisateurs lorsqu'ils développent leurs applications. Ces modules définissent le cœur des applications. Angular se distingue également par sa liaison de données bidirectionnelle, où toute modification du DOM est immédiatement répercutée dans l'application et vice-versa. Cela signifie que les développeurs ne sont plus obligés de recharger la page manuellement.
 
-However, the framework is quite complex and requires a lot of time and dedication to understand or even use properly. 
+Cependant, le framework est assez complexe et nécessite beaucoup de temps et de dévouement pour être compris ou même utilisé correctement. 
+
 
 ### Avantages et Inconvénients
 | Avantages  | Inconvénients |
