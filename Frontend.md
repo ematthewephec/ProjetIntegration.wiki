@@ -46,14 +46,14 @@ Cependant, le framework est assez complexe et nécessite beaucoup de temps et de
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
 | Supported and maintained by Google | Complex |
-| Job demand | Steep learning curve |
+| Uses plain HTML templates | Steep learning curve |
 | Two-way data binding | Hierarchical tree-like architecture |
 | Faster DOM Manipulation | Dependency Injection |
 | Faster Server Performance | Performance Tradeoff |
 | Ease of prototyping and iterative development support | Coupled to Javascript/Typescript |
 | Super ease of testing front-end applications| Two-way data binding leading to performance issues |
 | MVVM Architecture | Heavily weighted framework |
-| Uses plain HTML templates | Conformity to the MEAN stack |
+|  | Conformity to the MEAN stack |
 | | Migration |
 
 ## Vue 
