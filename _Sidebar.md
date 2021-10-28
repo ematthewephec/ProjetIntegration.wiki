@@ -45,7 +45,7 @@
 # Technologies
 
 * [Backend](https://github.com/ematthewephec/ProjetIntegration/wiki/Backend)
-* [FrontEnd](https://github.com/ematthewephec/ProjetIntegration/wiki/Frontend)
+* [Frontend](https://github.com/ematthewephec/ProjetIntegration/wiki/Frontend)
 * [Base de données](https://github.com/ematthewephec/ProjetIntegration/wiki/Base-de-donn%C3%A9es)
 * [Electronique](https://github.com/ematthewephec/ProjetIntegration/wiki/Electronique)
 * [Backend App](https://github.com/ematthewephec/ProjetIntegration/wiki/Technologie-application-backend)
