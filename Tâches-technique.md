@@ -27,7 +27,7 @@
 
 - **TT- 13** : `Manuel utilisation`: rédaction d’un manuel d’installation 
 
-- **TT- 14** : ``:
+- **TT- 14** : `Mise en place du VPS`:
 
 - **TT- 15** : ``:
 
