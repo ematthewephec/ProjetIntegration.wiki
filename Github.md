@@ -45,3 +45,9 @@ git merge <branche_source>
 Cette commande push <nom_branche> vers master
 
 git push -u origin <nom_branche>
+
+
+## Que mettre dans un commit: 
+
+[VOIR ICI dans notre wiki:  https://github.com/ematthewephec/ProjetIntegration/wiki/Devops](https://github.com/ematthewephec/ProjetIntegration/wiki/Devops)
+
