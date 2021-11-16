@@ -8,9 +8,9 @@ Notre application nous servira de relais entre le pc et le site web, il récupè
 
 Relir ….
 
-Ces informations sont alors récupérée par un PIC ([PIC18F458](https://github.com/ematthewephec/ProjetIntegration/blob/main/photos/pic.png)) qui VA S'occuper de les affiches sur un écran LCD ([écran](https://github.com/ematthewephec/ProjetIntegration/blob/main/photos/display.jpg)).
+Ces informations sont alors récupérée par un arduino  ([arduino UNO]()) qui VA S'occuper de les affiches sur un écran LCD ([écran](https://github.com/ematthewephec/ProjetIntegration/blob/main/photos/display.jpg)).
 
-En parallèle de l'envois des données vers le PIC afin d'assurer un affichage externe à l'ordinateur, l'application doit également envoyer les données vers une base de donnée ou elles seront stockées.
+En parallèle de l'envois des données vers l'arduino afin d'assurer un affichage externe à l'ordinateur, l'application doit également envoyer les données vers une base de donnée ou elles seront stockées.
 
 Le stockage en base de donnée permet au client de revoir par le biais de graphique les informations récoltées pour un jour ou plage de temps qu'il aura sélectionné ([exemple](https://github.com/ematthewephec/ProjetIntegration/blob/main/photos/graphique.png)).
 
