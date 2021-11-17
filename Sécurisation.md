@@ -22,3 +22,10 @@ En ce qui concerne la sécurisation du VPS nous avons tout d'abord installer un 
 
 Nous avons ensuite configurer un `FireWall` grâce au logiciel "iptables" qui nous permis de fermer tout les ports non utilisés et de laisser ouvert que ceux dont on a besoin.
 
+### Commande utiles
+
+```
+iptables -A INPUT -p tcp --destination-port 80 -j DROP       ==> Fermer le port 80
+iptables -A INPUT -p tcp --destination-port 80 -j ACCEPT     ==> Ouvrir le port 80
+```
+
