@@ -36,3 +36,6 @@ Il s'agit d'une requête de type `POST`, permettant de se connecter au site web.
     "password": "12345678", 
 }
 ```
+
+### Réponse
+Si le nom d'utilisateur correspond à un utilisateur inscrit et que son mot de passe est correct alors cela renvois comme réponse { "auth": true } ainsi que le token de connexion
