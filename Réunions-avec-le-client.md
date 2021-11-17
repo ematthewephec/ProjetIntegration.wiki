@@ -1,1 +1,1 @@
-liste des réunions avec le client
+* Réunion de lancement de projet (`02-10-2021`)
