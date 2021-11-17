@@ -31,4 +31,21 @@ iptables -A INPUT -p tcp --destination-port 80 -j ACCEPT     ==> Ouvrir le port 
 
 # Sécurité Base de données
 
-Pour ce qui est de la sécurisation de la base de données nous avons tout d'abord créer un USER qui ne possède que les doits dont il a besoin.
+Pour ce qui est de la sécurisation de la base de données nous avons tout d'abord créer un USER qui ne possède que les doits dont il a besoin et pour cela nous avons effectués les commandes suivantes.
+
+```
+CREATE USER 'user'@localhost IDENTIFIED BY 'password';
+GRANT PRIVILEGES ON 'yourDB'.* TO 'user'@localhost;
+```
+Liste des privilèges : 
+
+| **PRIVILEGE**  | **Description** |
+| ------------- | ------------- |
+| SELECT | Faire des sélection dans les tables |
+| INSERT | Ajouter des données dans les tables |
+| UPDATE | Modifier des données dans les tables |
+| DELETE | Supprimer des données dans les tables |
+| CREATE | Créer une nouvelle table |
+| ALTER | Modifier une table |
+| DROP  | Supprimer une table |
+| ALL | Donner tout les droits |
