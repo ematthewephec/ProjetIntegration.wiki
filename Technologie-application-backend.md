@@ -22,13 +22,10 @@ C++ est un langage de programmation orienté objet de bas niveau et est souvent 
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| Performance du langage C | |
-| Bcp de fonctionnalités | |
+| Performance du langage C | Langage complexe |
+| Bcp de fonctionnalités | Lenteur de la compilation |
 | Bon contrôle d'erreur | |
-| | |
-| | |
-| | |
-| | |
+| Multi-plateforme | |
 
 ## Python
 
@@ -38,25 +35,22 @@ Python est un langage de programmation très puissant et facile à apprendre. Il
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Intégrabilité | Exécution lente (ligne par ligne) |
+| Lisible | Faible pour le mobile |
+| Orienté objet | |
+| Interprété | |
+| Lisibilité | |
+
 ## JAVA
 
-Java is one of the programming languages for mobile app development. This language is mostly useful for server-side application to video games and mobile apps. The Java language is not only used for a particular platform but also used for the various operating systems. This language is known for Android development, but you can also develop a Windows application. This language has a feature like a write once and runs anywhere because of this feature you can run your application across multiple software platforms. The concept of the language depends on the objects. It is the excellent language for intermediate developers because the level of difficulty of this language is more than JavaScript. You can find freelance jobs online from various marketplace websites.
+Le Java est un langage de programmation orienté objet qui a vu le jour le 23 mai 1995. Il est souvent utilisé dans le cadre d'application mobile et jeux vidéos mais il peut également être utilisé pour des applications Windows. Une des particularité du Java est qu'il est "write once and runs anywhere", c'est à dire que l'on peut faire tourner une application à travers différentes platforms.
 
 ### Avantages et Inconvénients
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Orienté objet | Complexes |
+| Multithread | Code verbeux |
+| Performance élevée | Gros espace mémoire |
+| Sécurité | |
+| Portable | |
