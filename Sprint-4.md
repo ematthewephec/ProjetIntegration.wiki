@@ -16,6 +16,7 @@ US: Connexion application: en tant qu'utilisateur je souhaite pouvoir me connect
 
 
 TT: installation DB
+
 Nombre d'heures: 4
 
 
@@ -30,7 +31,7 @@ TT: Creation d'un logo
 Nombre d'heures: 4
 
 
-NOMBRE D'HEURES : 30
+NOMBRE D'HEURES du sprint: 30
 
 
 
