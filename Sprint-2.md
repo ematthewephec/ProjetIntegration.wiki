@@ -30,6 +30,8 @@ Suite à beaucoup d'imprévus durant ce sprint nous avons pus effectuer 3 réuni
 * La seconde, le mercredi vers 16h
 * Et le jeudi matin à L’Ephec.
 
+Elles ont permis de ce concerter sur l'avancée du projet et d'être certain qu'aucun membre du groupe n'était coincé dans son coin. Nous en avons également profiter pour discuter sur le type de base donnée que nous voulons utilisés
+
 responsable:  Gabriel 
 
 # Sprint review.
