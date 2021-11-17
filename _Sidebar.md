@@ -77,7 +77,7 @@
 
 # GDPR
 
-* [GDPR](https://github.com/ematthewephec/ProjetIntegration/wiki/GDPR)
+* [GDPR](https://github.com/ematthewephec/ProjetIntegration/wiki/GDPR&RGPD)
 
 # Installation
 
