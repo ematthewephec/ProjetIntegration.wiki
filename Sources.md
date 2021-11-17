@@ -29,6 +29,12 @@
 * https://www.javatpoint.com/pros-and-cons-of-react
 * https://www.koombea.com/blog/react-pros-and-cons-what-are-the-advantages-and-disadvantages-of-reactjs/
 * https://www.altexsoft.com/blog/engineering/the-good-and-the-bad-of-reactjs-and-react-native/
+* http://casteyde.christian.free.fr/cpp/cours/online/p160.html
+* https://fr.quora.com/Quelles-sont-les-principales-faiblesses-du-C++-en-tant-que-langage-de-programmation
+* https://tutos-gameserver.fr/2020/01/11/avantages-et-inconvenients-de-python-comment-il-domine-le-monde-de-la-programmation-serveur-dimpression/#Inconvenients_de_Python
+* https://fr.wikipedia.org/wiki/Java_(langage)
+* http://www.mcours.net/cours/pdf/info/presentation_de_java.pdf
+* https://fr.acervolima.com/avantages-et-inconvenients-de-java/
 
 ### Choix des linter
 
