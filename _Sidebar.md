@@ -17,7 +17,6 @@
 * [Utilisateurs cibles](https://github.com/ematthewephec/ProjetIntegration/wiki/Utilisateurs-cibles)
 * [Réunions client](https://github.com/ematthewephec/ProjetIntegration/wiki/R%C3%A9unions-avec-le-client)
 * [Notes réunions client](https://github.com/ematthewephec/ProjetIntegration/wiki/Notes-des-r%C3%A9unions-avec-le-client)
-* [Arborescences](https://github.com/ematthewephec/ProjetIntegration/wiki/Arborescences)
 
 # Backlog
 
@@ -55,6 +54,7 @@
 
 # Architecture / Schémas
 
+* [Arborescences](https://github.com/ematthewephec/ProjetIntegration/wiki/Arborescences)
 * [Choix du Linter](https://github.com/ematthewephec/ProjetIntegration/wiki/Choix-du-Linter)
 * [Architecture et Schémas Backend](https://github.com/ematthewephec/ProjetIntegration/wiki/Explication-Backend)
 * [Architecture et Schémas  DB](https://github.com/ematthewephec/ProjetIntegration/wiki/Explication-DB)
