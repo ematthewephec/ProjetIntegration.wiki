@@ -17,7 +17,10 @@ Contient le pourcentage de les informations de l'ordinateur à une certaine date
 Contient le pourcentage de la batterie à une certaine date et heure données 
 ### storage_test
 Contient le pourcentage de la pourcentage de stockage disques à une certaine date et heure données 
-Users
+
+
+### Users
+Contient les informations concernants les utilisateurs. 
 
 
 
