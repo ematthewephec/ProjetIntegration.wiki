@@ -19,7 +19,6 @@
 * https://mariadb.com/docs/clients/mariadb-connectors/connector-python/
 
 ### Choix des technologies
-
 * https://blog.axopen.com/2021/04/symfony-php-framework-choix-developpement-web/
 * https://waytolearnx.com/2020/02/cest-quoi-django-avantages-et-inconvenients.html
 * https://stationspatiale.com/articles/developpeur-django-freelance/
@@ -44,6 +43,7 @@
 * https://eslint.org/docs/rules/
 
 ### Tests
-
 * https://www.postman.com/
 * https://www.cypress.io/
+* https://knapsackpro.com/testing_frameworks/difference_between/jasmine/vs/jest
+* https://docs.python.org/3/library/unittest.html
