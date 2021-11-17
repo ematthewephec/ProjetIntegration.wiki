@@ -1,4 +1,4 @@
-#SCRUM PLANING
+# SCRUM PLANING
 
 TT: sécurisation
 
