@@ -1,2 +1,4 @@
-* `02-10-2021` Réunion de lancement de projet
-<details><summary>Toggle me!</summary>Peek a boo!</details>
+* `24-09-2021` Réunion de lancement de projet <details><summary></summary>Lors de cette réunion nous avons discuté avec le client sur ses besoins afin d'adapter au mieux notre projet. Nous avons également pris note de ses potentiels contrainte afin qu'elles soient bien clair avant de députer la conception.</details>
+* `09-10-2021` Présentation des maquettes <details><summary></summary>Cette réunion nous à permis de montrer les différentes maquettes de l'application et du site internet. Le client avait est satisfait du rendu visuel que nous luis proposons et nous laisse une total liberté pour les maquettes qui ne sont pas encore élaborées car il aime bien le design de celles qui sont déjà faites.</details>
+* `23-10-2021` Première démonstration <details><summary></summary>Pendant cette réunion nous avons pu faire une démonstration sur l'avancée actuelle du projet au client. Nous l'avons faites juste après le Sprint numéro 2 car le client n'étais pas disponible pour le Sprint 1. Le client est pour l'instant satisfait de l'avancement du projet.</details>
+
