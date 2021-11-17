@@ -29,3 +29,6 @@ iptables -A INPUT -p tcp --destination-port 80 -j DROP       ==> Fermer le port 
 iptables -A INPUT -p tcp --destination-port 80 -j ACCEPT     ==> Ouvrir le port 80
 ```
 
+# Sécurité Base de données
+
+Pour ce qui est de la sécurisation de la base de données nous avons tout d'abord créer un USER qui ne possède que les doits dont il a besoin.
