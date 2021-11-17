@@ -35,6 +35,8 @@
 * https://fr.wikipedia.org/wiki/Java_(langage)
 * http://www.mcours.net/cours/pdf/info/presentation_de_java.pdf
 * https://fr.acervolima.com/avantages-et-inconvenients-de-java/
+* https://www.educba.com/kivy-vs-tkinter/
+* 
 
 ### Choix des linter
 
