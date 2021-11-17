@@ -49,3 +49,15 @@ Liste des privilèges :
 | ALTER | Modifier une table |
 | DROP  | Supprimer une table |
 | ALL | Donner tout les droits |
+
+# Sécurité des mots de passe
+
+Pour la sécurité des mots de passe nous utilisons le module `bcrypt` de NodeJS afin de hasher nos mots de passe dans la base de données.
+
+Voici un exemple d'utilisation
+
+```Javascript
+bcrypt.hash("password", 10, (err, hash) => {
+       console.log(salt + hash)
+    });
+```
