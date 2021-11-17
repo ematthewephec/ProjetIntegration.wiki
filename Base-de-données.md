@@ -22,49 +22,39 @@ Ensuite, nous avons réfléchis à utiliser `MySQL` mais comme ce dernier n'est 
 # Technologie 
 ## Maria DB
 
-MariaDB est un système de gestion de base de données relationnelle (SGBDR) open source qui constitue une solution de remplacement compatible avec la technologie très répandue des bases de données MySQL. Ce système a été créé sous la forme d'un dérivé logiciel (fork) de MySQL par les développeurs ayant joué un rôle essentiel dans la création de la base d'origine ; ils ont conçu MariaDB en 2009 en réaction à l'acquisition de MySQL par Oracle Corp.
-
-MariaDB repose sur SQL et prend en charge le traitement de données selon le modèle ACID, c'est-à-dire avec garantie d'atomicité, de cohérence, d'isolation et de durabilité des transactions. Entre autres fonctionnalités, la base de données prend en charge les API JSON, la réplication parallèle des données et de nombreux moteurs de stockage, dont InnoDB, MyRocks, Spider, Aria, TokuDB, Cassandra et MariaDB ColumnStore.
+MariaDB est un système de gestion de base de données relationnelle totalement open source. Ce système a été créé par Michael Wideniussous en 2009 en tant que dérivé open source du logiciel MySQL. Il utilise le langage SQL afin de pouvoir ajouter, modifier et supprimer des données dans les tables. 
 
 ### Avantages et Inconvénients
 
-| Avantages  | Inconvénients |
+| **Avantages**  | **Inconvénients** |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Mises à jour fréquentes | Pas totalement compatible avec MySQL |
+| 100% Open source | Mise en cache pourrait être plus rapide |
+| Fonctionne avec de nombreux languages |  |
+| Bonnes performances | |
+| Fonctionnalités riches | |
+| Il utilise le language standard SQL | |
 
 ## MYSQL
 
-Parmi ces logiciels, l’un des plus populaires est MySQL. Il fut développé en 1994 par l’entreprise suédoise MySQL AB. En 2008, MySQL AB fut intégralement acquise par l’entreprise américaine Sun Microsystems. Puis, en 2010, Oracle acquit à son tour Sun Microsystems.
-
-Le système MySQL présente plusieurs particularités. Tout d’abord, il s’agit d’un logiciel Open Source utilisable librement et modifiable à volonté. N’importe qui peut l’installer et personnaliser le code source pour répondre à ses besoins spécifiques.
+Le système MySQL est très similaire à MariaDB, c'est à dire un système de base de données relationnel utilisant le langage SQL afin d'ajouter, modifier et supprimer des données. Il est distribué sous la licence GLP et sous une licence propriétaire.
 ### Avantages et Inconvénients
 
-| Avantages  | Inconvénients |
+| **Avantages**  | **Inconvénients** |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Base de donnée relationelle | Prévu pour fonctionner parfaitement avec PHP  |
+| Multi utilisateurs | Ne gère pas les requètes impriquées |
+| Multi plateforme | |
+| Il utilise le language standard SQL | |
+| Beaucoup de documentation + grande commmunautée ||
+
 ## Mongo DB
-MongoDB (de l'anglais humongous qui peut être traduit par « énorme ») est un système de gestion de base de données orienté documents, répartissable sur un nombre quelconque d'ordinateurs et ne nécessitant pas de schéma prédéfini des données. Il est écrit en C++. Le serveur et les outils sont distribués sous licence SSPL, les pilotes sous licence Apache et la documentation sous licence Creative Commons4. Il fait partie de la mouvance NoSQL.
+MongoDB (cela vient de l'anglais "humongous" qui peut être traduit en "énorme" ou "gigantesque") est un système de gestion de base de données orienté documents. Il ne nécessite aucun schéma prédéfini des données. Il fait partie des bases de données de type NoSQL et est écrit en language C++.
 
 ### Avantages et Inconvénients
 
-| Avantages  | Inconvénients |
+| **Avantages**  | **Inconvénients** |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Orienté document | Ne fonctionne pas avec un sytème de table |
+| Excellente performances | Nouveau language a apprendre |
+| Jystème de gestion en JSON |
