@@ -60,4 +60,6 @@ Voici un exemple d'utilisation
 bcrypt.hash("password", salt, (err, hash) => {
        console.log(salt + hash)
     });
+
+// salt est le temps que le hashage va prendre pour se faire
 ```
