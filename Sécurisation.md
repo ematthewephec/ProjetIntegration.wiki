@@ -57,7 +57,7 @@ Pour la sécurité des mots de passe nous utilisons le module `bcrypt` de NodeJS
 Voici un exemple d'utilisation
 
 ```Javascript
-bcrypt.hash("password", 10, (err, hash) => {
+bcrypt.hash("password", salt, (err, hash) => {
        console.log(salt + hash)
     });
 ```
