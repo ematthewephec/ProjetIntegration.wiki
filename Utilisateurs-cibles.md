@@ -1,1 +1,3 @@
-le monitoring est dédié seulement aux entreprises et a une seule personne par prototype. le prototype accompagnera souvent l'ordinateur de l'utilisateur. Ces utilisateurs sont des utilisateurs de logiciels qui demande beaucoup de ressources. 
+le monitoring est dédié seulement aux entreprises et a une seule personne par prototype. le prototype accompagnera souvent l'ordinateur de l'utilisateur. Ces utilisateurs sont des utilisateurs de logiciels qui demande beaucoup de ressources.
+
+Les principaux utilisateurs ciblés par notre système sont les personnes ayant besoin d'un monitoring leur permettant de visualiser l'utilisations des composants de leurs ordinateurs sur une application personnalisée mais également sur un écran externe et sur un site web afin de voir leurs utilisations sur ou à une période donnée.
