@@ -1,37 +1,38 @@
 # Choix technologie application 
-# Technologie 
+
+Nous avons fais différentes recherches sur quel langage utilisé pour le backend de notre application, suite à cela nous avons décidés d'utiliser le python. Nous avons fait ce choix  car premièrement il dispose de toutes les librairies dont nous aurons besoin, ensuite tout les membres du groupe sont familier avec ce langage mais également le client qui désirais que nous utilisions ce langage pour son application.
+
 ## C. Sharp
 
-C# is the specially developed language for Windows application. The C# is the multi-paradigm and object-oriented programming language developed by Microsoft as a part of a .NET initiative. The syntax of C# language is similar to Java, so if you are Java developer, then you can easily create an application in C# programming language. Because of this language developer can create an excellent and interactive app in Windows. The C# has combine features of both C and C++ language.
+Le C# est un des langages les plus utilisés pour les applications Windows. Il est orienté objet et a été créé par Microsoft en tant que dérivé du language .NET. Il utilise la même syntaxe que le langage Java et C++
 
 ### Avantages et Inconvénients
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Tout type de projet | Propriétaire sur de nombreux outils (.NET) |
+| Parfaitement intégrer pour Windows | Problème de compatibilité avec des anciens framework .NET |
+| Grande communauté | |
+| Facilité de débogage | |
+
 ## C++
-C++ est un langage de programmation procédural à usage général qui a été développé comme une extension du langage C. Étant un langage orienté objet de bas niveau, il offre aux développeurs un contrôle puissant sur les ressources système et la mémoire. Un programmeur peut utiliser C++ non seulement pour le développement d'applications de bureau, mais aussi pour des systèmes, des navigateurs, des jeux et bien plus encore. Pour éditer et déboguer le code source de C ou C++, vous pouvez utiliser des IDE comme Eclipse, NetBeans, Qt Creator, Visual Studio et XCode. Certaines applications populaires comme Adobe Creative Suite, MS Office et Google Chrome sont développées en C++.
+C++ est un langage de programmation orienté objet de bas niveau et est souvent considérer comme une extension du langage C. Il est assez populaire car il permet aux développeurs d'avoir un contrôle puissant sur les ressources système et la mémoire. Le C++ est non seulement utilisé pour le développement d'applications de bureau, mais également pour des systèmes, des navigateurs, des jeux et bien plus encore. Certaines applications populaires comme Adobe Creative Suite, MS Office et Google Chrome sont développées en C++.
 
 ### Avantages et Inconvénients
 
 | Avantages  | Inconvénients |
 | ------------- | ------------- |
+| Performance du langage C | |
+| Bcp de fonctionnalités | |
+| Bon contrôle d'erreur | |
 | | |
 | | |
 | | |
 | | |
-| | |
-| | |
-| | |
+
 ## Python
 
-Python est un langage de programmation orienté objet de haut niveau qui n'a pas besoin d'un programmeur pour écrire des lignes de code plus longues pour exécuter le concept. C'est l'un des langages très flexibles que l'on peut utiliser. Non seulement cela, mais Python dispose d'une vaste gamme de cadres d'interface graphique qui permettent aux développeurs de créer une application de manière simple et sécurisée. Certains des frameworks que vous pouvez utiliser pour développer non seulement des applications Windows, mais aussi d'autres avec Python, incluent PyQT (une combinaison de la bibliothèque QT et de Python) qui permet au développeur de décider s'il souhaite créer des dialogues visuels à l'aide de QT Designer ou créer un programme à l'aide de code; Kivy (un framework OpenGL ES2) permet aux programmeurs d'écrire du code une seule fois et de l'utiliser sur différentes plates-formes ; WxPython, PyGUI et Tkinter.
+Python est un langage de programmation très puissant et facile à apprendre. Il dispose d'une structures de données de haut niveau et permet une approche simple mais efficace de la programmation orientée objet. Il est utilisé dans beaucoup de domaine, que ce soit le scripting, l'applicatif mais également le WEB grâce aux nombreuses libraires que compose ce langage. De plus, tout les membres du groupes sont très familier avec ce langage.
 
 ### Avantages et Inconvénients
 
