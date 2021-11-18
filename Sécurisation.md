@@ -61,5 +61,6 @@ bcrypt.hash("password", salt, (err, hash) => {
        console.log(salt + hash)
     });
 
+# letsencrypte pour le server OVH
 // salt est le temps que le hashage va prendre pour se faire
 ```
