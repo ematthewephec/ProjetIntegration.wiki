@@ -33,6 +33,7 @@ Nombre d'heures: 4
 
 NOMBRE D'HEURES du sprint: 30
 
+Responsable: Louis
 
 
 
