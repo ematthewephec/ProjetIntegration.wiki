@@ -32,10 +32,14 @@ La seconde, le mercredi vers 16h
 Et le vendredi après-midi.
 Elles ont permis de ce concerter sur l'avancée du projet et d'être certain qu'aucun membre du groupe n'était coincé dans son coin. Nous en avons également profiter pour discuter le fonctionnement de l'app ainsi que son interface.
 
+responsable: Matthew
+
 #Sprint review.
 
 Durant ce sprint, nous avons eu l'occasion de présenter nos idées graphiques ainsi que des projets de conceptions 3D(logo et boitier),La détection du prototype par l'ordinateur de l’utilisateur ainsi que la mise en ligne du site web.
 
+
+responsable: Gabriel
 
 # Sprint rétrospective.
 
@@ -49,6 +53,8 @@ En tant que utilisateur je souhaite pouvoir effectuer un speed test à l’aide 
 En tant qu'utilisateur je souhaite pouvoir me connecter sur l’application pour lié le site web à l’application
 
 les autres users stories sont quand à elle terminée.
+
+responsable: Louis
 
 
 
