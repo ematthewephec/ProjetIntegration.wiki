@@ -19,6 +19,7 @@
 * [Python to MongoDB Tutorial #1](https://www.tutorialspoint.com/mongodb/index.htm)
 * [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/lp/try2?utm_content=controlhterms&utm_source=google&utm_campaign=gs_emea_belgium_search_core_brand_atlas_desktop&utm_term=mongodb&utm_medium=cpc_paid_search&utm_ad=e&utm_ad_campaign_id=12212624380&adgroup=115749707263&gclid=Cj0KCQiAkNiMBhCxARIsAIDDKNWqDEI_XNE-O1vbU8aunE1bmZfKmE0JBEerXD36BuRH4RzYpZEgXK4aAhmbEALw_wcB)
 * [Python to MongoDB Tutorial #2](https://www.mongodb.com/languages/python)
+* [MongoDB Installation](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/)
 
 ### Choix des technologies
 * https://blog.axopen.com/2021/04/symfony-php-framework-choix-developpement-web/
