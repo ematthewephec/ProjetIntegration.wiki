@@ -1,5 +1,9 @@
 # bibliographie 
 
+Pour notre bibliographie nous avons utilisés [scribbr](https://www.scribbr.fr/generateur-apa/) qui permet de générer des sources propres avec la bonne syntaxe.
+
+# Sources 
+
 * Wikipedia contributors. (2021b, novembre 22). Time series database. Wikipedia. https://en.wikipedia.org/wiki/Time_series_database
 * Wikipedia contributors. (2021a, septembre 27). InfluxDB. wikipedia. https://fr.wikipedia.org/wiki/InfluxDB#Aper%C3%A7u_technique
 
