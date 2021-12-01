@@ -47,7 +47,7 @@
 * List of available rules. (s. d.). ESLint - Pluggable JavaScript Linter. https://eslint.org/docs/rules/
 
 ### Tests
-* https://www.postman.com/
-* https://www.cypress.io/
-* https://knapsackpro.com/testing_frameworks/difference_between/jasmine/vs/jest
-* https://docs.python.org/3/library/unittest.html
+* Postman. (s. d.). Postman. https://www.postman.com/
+* JavaScript End to End Testing Framework. (s. d.). JavaScript End to End Testing Framework | Cypress.Io. https://www.cypress.io/
+* Jasmine vs Jest comparison of testing frameworks. (s. d.). Knapsackpro. https://knapsackpro.com/testing_frameworks/difference_between/jasmine/vs/jest
+* unittest — Unit testing framework — Python 3.10.0 documentation. (s. d.). Python. https://docs.python.org/3/library/unittest.html
