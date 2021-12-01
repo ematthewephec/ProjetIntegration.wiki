@@ -51,3 +51,4 @@
 * https://www.cypress.io/
 * https://knapsackpro.com/testing_frameworks/difference_between/jasmine/vs/jest
 * https://docs.python.org/3/library/unittest.html
+* Wikipedia contributors. (2021a, novembre 22). Time series database. Wikipedia. https://en.wikipedia.org/wiki/Time_series_database
