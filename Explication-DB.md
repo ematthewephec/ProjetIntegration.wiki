@@ -7,18 +7,19 @@ Explication DB
 
 Ce projet est basé sur 6 tables dans notre base de données : 
 
-### cpu_test
+### cpu
 Contient le pourcentage du processeur à une certaine date et heure données 
-### ram_test 
+### ram 
 Contient le pourcentage de la mémoire vive à une certaine date et heure données 
-### basic_info_test
+### info
 Contient le pourcentage de les informations de l'ordinateur à une certaine date et heure données 
-### battery_test 
+### battery 
 Contient le pourcentage de la batterie à une certaine date et heure données 
-### storage_test
+### storage
 Contient le pourcentage de la pourcentage de stockage disques à une certaine date et heure données 
 
-
+###pcs
+Contient les informations concernants les PCs des utilisateurs
 ### Users
 Contient les informations concernants les utilisateurs. 
 
