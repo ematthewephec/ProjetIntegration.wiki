@@ -2,6 +2,7 @@
 
 * [Lien Trello](https://trello.com/b/EUHt6Wjj/projet-int%C3%A9gration)
 * [Lien Clockify](https://clockify.me/projectsarchived=ACTIVE&billable=NONE&containsClient=true&containsUser=true&page=1&limit=50&sortColumn=NAME&sortOrder=ASCENDING)
+* [A mettre en avant](https://github.com/ematthewephec/ProjetIntegration/wiki/A-mettre-en-avant)
 
 # Projet
 
