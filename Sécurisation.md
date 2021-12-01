@@ -1,9 +1,17 @@
 # Sécurité du site web
 
-## Certbot
-aaaaa
+## SSL
 
-## Let's Encrypt
+Pour la génération de notre certificat SSL nous avons utilisés `Let’s Encrypt` qui permet de le faire gratuitement et facilement grâce à son logiciel `Certbot` qui automatise la plupart des étapes requises.
+
+### Installation
+```
+1. sudo apt install certbot python3-certbot-nginx            # Installation de Certbot
+2. sudo nano /etc/nginx/sites-available/example.com          # Vérifier le fichier de configuration
+3. sudo certbot --nginx -d checkpcs.com -d www.checkpcs.com  # Obtenir le certificat SSL
+4. sudo systemctl status certbot.timer                       # Vérifier l'auto-renouvellement
+
+```
 
 # Sécurité VPS
 
