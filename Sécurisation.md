@@ -12,6 +12,21 @@ Pour la génération de notre certificat SSL nous avons utilisés `Let’s Encry
 4. sudo systemctl status certbot.timer                       # Vérifier l'auto-renouvellement
 
 ```
+## Honeypot
+
+Nous avons également installer des Honeypots (pot de miel) pour la sécurisation de nos formulaires, cela permet d'éviter les "spambots".
+Concrètement, cela consiste à mettre des inputs non utilisés dans le formulaire et lors de la soumissions de ce dernier cela vérifie si ils sont bien vides.
+
+## Captcha
+
+Finalement, afin de sécuriser au mieux nos formulaires nous décidés d'utiliser les Recaptchas de Google via le module `ReCAPTCHA` de React.
+
+### Installation
+```
+1. Génération d'une pair de clé Recaptcha qui sera liée à notre site internet via ce [site](https://www.google.com/recaptcha/admin/create).
+2. Il faut ensuite installer et importer dans notre fichier le module Recaptcha de React. 
+3. Finalement, il suffit de créer un composant <ReCaptcha/> qui contiendra la clé ainsi que différent paramètre tels que render qui permet de dire si la captcha est explicite ou non.
+```
 
 # Sécurité VPS
 
