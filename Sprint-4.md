@@ -15,6 +15,9 @@ Nombre d'heures: 5
 US: Envoyer un Mail depuis le site web: en tant qu'utilisateur je souhaite contacter les responsable depuis le site
 
 
+
+
+
 TT: installation DB
 
 Nombre d'heures: 4
@@ -52,6 +55,21 @@ Durant ce sprint, nous avons eu l'occasion de présenter notre page contact ains
 
 
 responsable: François
+
+
+
+
+# Sprint rétrospective.
+Dans l'ensemble ce sprint fut different que les précédents car les certaines taches furent plus complexe que prévue et donc dans certains cas. Nous avons du faire un gros travail de recherche sur la page contact du site ansi que ça sécurisation. Les US, et TT sont pas totalement terminées. Nous avons eu un problème avec notre fournisseur de filament qui nous envoyé du filament non recyclé. Dans le cadre du cours RSE, nous l'avons renvoyé.
+et nous attendons le filament demandé qui doit arriver semaine prochaine
+
+Comme:
+
+US: Boite imprimer en 3D: En tant que client je souhaite que l’écran soit dans un boite imprimer en 3D robuste avec le nom du produit dessus.
+
+
+responsable: Matthew
+
 
 
 
