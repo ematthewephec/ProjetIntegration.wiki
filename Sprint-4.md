@@ -12,7 +12,7 @@ Nombre d'heures: 5
 
 
 
-US: Connexion application: en tant qu'utilisateur je souhaite pouvoir me connecter sur l’application pour lié le site web à l’application
+US: Envoyer un Mail depuis le site web: en tant qu'utilisateur je souhaite contacter les responsable depuis le site
 
 
 TT: installation DB
