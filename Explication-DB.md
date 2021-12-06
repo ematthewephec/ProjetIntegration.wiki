@@ -1,6 +1,6 @@
 Explication DB
 
-![CheckPC DB Architecture](https://github.com/ematthewephec/ProjetIntegration/blob/Server-OVH/photos/database.png)
+![CheckPC DB Architecture](https://github.com/ematthewephec/ProjetIntegration/blob/shop/photos/database2.png)
 
 
 ## Les tables
