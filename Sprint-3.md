@@ -34,7 +34,7 @@ Elles ont permis de ce concerter sur l'avancée du projet et d'être certain qu'
 
 responsable: Matthew
 
-#Sprint review.
+# Sprint review.
 
 Durant ce sprint, nous avons eu l'occasion de présenter nos idées graphiques ainsi que des projets de conceptions 3D(logo et boitier),La détection du prototype par l'ordinateur de l’utilisateur ainsi que la mise en ligne du site web.
 
