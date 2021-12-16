@@ -9,3 +9,4 @@ Pour la partie test unitaire de notre javascript nous avons décidés d'utiliser
 
 En ce qui concerne le testing de notre partie python nous utiliserons le module python `unittest` qui est une des librairies de testing les plus utilisées dans le domaine. Dans notre cas il nous permettra principalement d'effectuer des tests sur les envois en DB mais également des différents fonctions qui permettent de récupérer l'utilisation des composants.
 
+Dans le cas du code C, après discussion avec notre coach comme nous avons peu de ligne de code, de sa complexité à mettre en place avec l'arduino et du fait que d’après notre coach les test unitaire en C est très complexe pour peu de résultats, nous avons décidé de faire notre propre test intégré au script qui contrôle le que le numéro ro de variable maximum est bien égal au maximum-1 ( vu que 0 est considérer comme la première page. 
