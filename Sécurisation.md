@@ -58,6 +58,27 @@ Nous avons ensuite configurer un `FireWall` grâce au logiciel "iptables" qui no
 iptables -A INPUT -p tcp --destination-port 80 -j DROP       ==> Fermer le port 80
 iptables -A INPUT -p tcp --destination-port 80 -j ACCEPT     ==> Ouvrir le port 80
 ```
+## Changement de mot passe
+
+Nous avons changer le mot de passe de l'utilisateur debian afin d'augmenter la sécurité de notre VPS.
+
+```
+passwd
+[Entrer l'ancien mot de passe]
+[Entrer le nouveau mot de passe]
+[Re rentrer le nouveau mot de passe]
+```
+
+## Changement le port du SSH
+
+Nous avons changer le port du SSH afin qu'il ne soit pas la valeur par default (soit 22)
+
+```
+nano /etc/ssh/sshd.conf
+[Modifier la ligne PORT ...]
+[Sauvegarder]
+systemctl restart sshd
+```
 
 # Sécurité Base de données
 
