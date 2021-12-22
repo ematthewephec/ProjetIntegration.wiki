@@ -5,3 +5,5 @@ Le test end 2 end est une technique qui va tester l'ensemble du produit du débu
 ## Technologie
 
 Afin d'effectuer nos tests end 2 end du site web nous avons décidés d'utilisé `Cypress`.
+
+Pour lancer les tests d'intégrations il faut utiliser la commande `npm run test`.
