@@ -11,9 +11,7 @@ Ce projet est basé sur 8 tables dans notre base de données :
 ### cpu
 Contient le pourcentage du processeur à une certaine date et heure données 
 ### ram 
-Contient le pourcentage de la mémoire vive à une certaine date et heure données 
-### info
-Contient le pourcentage de les informations de l'ordinateur à une certaine date et heure données 
+Contient le pourcentage de la mémoire vive à une certaine date et heure données  
 ### battery 
 Contient le pourcentage de la batterie à une certaine date et heure données 
 ### storage
