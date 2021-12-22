@@ -45,6 +45,41 @@ Pour notre bibliographie nous avons utilisés [scribbr](https://www.scribbr.fr/g
 * F. (2021a, mars 23). Kivy vs Tkinter. EDUCBA. https://www.educba.com/kivy-vs-tkinter/
 * A. (2019a, août 3). pygame - pygame vs tkinter. Communauté en ligne pour les développeurs. https://askcodez.com/pygame-vs-tkinter.html
 
+### Compilation des fichiers .py vers .exe
+* add static files into generated exe file · Issue #5522 · pyinstaller/pyinstaller. (s. d.). GitHub. https://github.com/pyinstaller/pyinstaller/issues/5522
+* Application enters infinite loop after PyInstaller build · Issue #1921 · pyinstaller/pyinstaller. (s. d.). GitHub. https://github.com/pyinstaller/pyinstaller/issues/1921
+* CodersLegacy. (2020, 30 décembre). Auto py to exe Tutorial. Consulté le 21 décembre 2021, à l’adresse https://coderslegacy.com/python/auto-py-to-exe-tutorial/
+* Dowd, P. B. E. (2011, 2 décembre). Dowd and Associates. Dowd and Associates. Consulté le 21 décembre 2021, à l’adresse http://www.dowdandassociates.com/blog/content/howto-set-an-environment-variable-in-windows-command-line-and-registry/
+* Get and Set env vars in Python on Windows. (2020, 12 mai). Stack Overflow. Consulté le 21 décembre 2021, à l’adresse https://stackoverflow.com/questions/61757061/get-and-set-env-vars-in-python-on-windows
+* How to Convert any Python File to .EXE. (2018, 28 novembre). YouTube. Consulté le 21 décembre 2021, à l’adresse https://www.youtube.com/watch?v=UZX5kH72Yx4
+* How to Set and Get Environment Variables in Python. (s. d.). Able. https://able.bio/rhett/how-to-set-and-get-environment-variables-in-python--274rgt5#:%7E:text=To%20set%20and%20get%20environment%20variables%20in%20Python%20you%20can,Get%20environment%20variables%20USER%20%3D%20os
+loading-environment-modules-within-a-python-script. (2014, 4 juin). Stack Overflow. Consulté le 21 décembre 2021, à l’adresse https://stackoverflow.com/questions/24044373/loading-environment-modules-within-a-python-script
+* ModuleNotFoundError : No module named « __builtin__ » · Issue #16 · hfoffani/pddl-lib. (s. d.). GitHub. https://github.com/hfoffani/pddl-lib/issues/16
+* Python Tutorial : How to Set the Path and Switch Between Different Versions/Executables (Windows). (2018, 26 juillet). YouTube. Consulté le 21 décembre 2021, à l’adresse https://www.youtube.com/watch?v=OdIHeg4jj2c
+* Vollebregt, B. (s. d.). Issues When Using auto-py-to-exe. Nitratine. Consulté le 21 décembre 2021, à l’adresse https://nitratine.net/blog/post/issues-when-using-auto-py-to-exe/
+* Why use getattr instead of hasattr for sys.frozen? (2019, 8 décembre). Stack Overflow. Consulté le 21 décembre 2021, à l’adresse https://stackoverflow.com/questions/59238237/why-use-getattr-instead-of-hasattr-for-sys-frozen
+
+### Python Unit Testing
+* Mocking Functions Part II | Better Unit testing in Python. (2021, 14 décembre). Medium. https://medium.com/@durgaswaroop/writing-better-tests-in-python-with-pytest-mock-part-2-92b828e1453c
+* Mocking functions with Pytest-mock Part I | Analytics Vidhya. (2021, 14 décembre). Medium. https://medium.com/analytics-vidhya/mocking-in-python-with-pytest-mock-part-i-6203c8ad3606
+
+### App Code optimization
+* call function after certain time and kill on button press, tkinter. (2014, 1 octobre). Stack Overflow. https://stackoverflow.com/questions/26152426/call-function-after-certain-time-and-kill-on-button-press-tkinter
+* maximum recursion depth exceeded. (s. d.). Welcome to Python-Forum.Io. https://python-forum.io/thread-9421.html
+* maximum recursion depth exceeded while calling a python object. (2014, 9 avril). Stack Overflow. https://stackoverflow.com/questions/22955575/maximum-recursion-depth-exceeded-while-calling-a-python-object/22959959
+* Meaning of daemon property on Python Threads. (2010, 1 décembre). Stack Overflow. https://stackoverflow.com/questions/4330111/meaning-of-daemon-property-on-python-threads
+* Python : import module from another directory at the same level in project hierarchy. (2013, 19 novembre). Stack Overflow. https://stackoverflow.com/questions/20075884/python-import-module-from-another-directory-at-the-same-level-in-project-hierar
+* Python Tkinter after() does not work as expected. (2017, 29 avril). Stack Overflow. https://stackoverflow.com/questions/43697940/python-tkinter-after-does-not-work-as-expected
+* run daemons only when frames are opened in tkinter. (2020, 16 juillet). Stack Overflow. https://stackoverflow.com/questions/62929716/run-daemons-only-when-frames-are-opened-in-tkinter
+* Tk window not displaying until loop has completed. (s. d.). Welcome to Python-Forum.Io. https://python-forum.io/thread-34564.html
+* Tkinter - RuntimeError : maximum recursion depth exceeded. (2012, 6 avril). Stack Overflow. https://stackoverflow.com/questions/10039485/tkinter-runtimeerror-maximum-recursion-depth-exceeded
+* Tkinter : How to use threads to preventing main event loop from « freezing ». (2013, 25 mai). Stack Overflow. https://stackoverflow.com/questions/16745507/tkinter-how-to-use-threads-to-preventing-main-event-loop-from-freezing
+* Tkinter locks Python when an icon is loaded and tk.mainloop is in a thread. (2009, 29 juillet). Stack Overflow. https://stackoverflow.com/questions/1198262/tkinter-locks-python-when-an-icon-is-loaded-and-tk-mainloop-is-in-a-thread
+* Tkinter with multiple threads. (2015, août 23). Stack Overflow. https://stackoverflow.com/questions/32168871/tkinter-with-multiple-threads
+* Update Tkinter GUI from a separate thread running a command. (2020, 9 octobre). Stack Overflow. https://stackoverflow.com/questions/64287940/update-tkinter-gui-from-a-separate-thread-running-a-command
+* Using RxPy in current thread without any scheduler · Issue #250 · ReactiveX/RxPY. (s. d.). GitHub. https://github.com/ReactiveX/RxPY/issues/250
+* Why is multithreading a member function in tkinter not thread safe? (2020, 15 novembre). Stack Overflow. https://stackoverflow.com/questions/64850894/why-is-multithreading-a-member-function-in-tkinter-not-thread-safe
+
 ### Choix des linter
 
 * Configuration — Pylint 2.12.2-dev0 documentation. (s. d.). Pylint. https://pylint.pycqa.org/en/latest/user_guide/options.html
