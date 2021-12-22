@@ -1,6 +1,6 @@
 Explication DB
 
-![CheckPC DB Architecture](https://github.com/ematthewephec/ProjetIntegration/blob/shop/photos/db.png)
+![CheckPC DB Architecture](https://github.com/ematthewephec/ProjetIntegration/blob/main/photos/db.PNG)
 
 
 ## Les tables
