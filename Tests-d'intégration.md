@@ -4,4 +4,9 @@ Tout d'abord le test d'intégration est la suite logique au test unitaire car ap
 
 ## Technologie
 
-Afin d'effectuer nos test API nous avons décidé d'utiliser Postman. Cependant nous n'avons pas encore écris de test avec celui-ci mais nous sommes à l'aise avec son utilisation car certain d'entre nous l'on déjà utilisé.
+Afin d'effectuer nos test API nous avons décidé d'utiliser `Postman`, voici la liste des liens afin d'accéder au documentation de ces dernières : 
+
+- User : https://documenter.getpostman.com/view/15083626/UVRDF4wT
+- Mail : https://documenter.getpostman.com/view/15160156/UVRDEk4s
+- Ressources : https://documenter.getpostman.com/view/15160156/UVRDEk4v
+- Shop : https://documenter.getpostman.com/view/15160156/UVRDEk9F
