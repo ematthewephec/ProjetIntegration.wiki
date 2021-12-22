@@ -6,7 +6,7 @@ Explication DB
 
 ## Les tables
 
-Ce projet est basé sur 6 tables dans notre base de données : 
+Ce projet est basé sur 8 tables dans notre base de données : 
 
 ### cpu
 Contient le pourcentage du processeur à une certaine date et heure données 
@@ -24,6 +24,10 @@ Contient les informations concernants les PCs des utilisateurs
 ### Users
 Contient les informations concernants les utilisateurs. 
 
+### produit
+Contient les différents produits commandé
+### commande
+Contient la commande effectue par l'utilisateur. 
 
 
 
