@@ -1,7 +1,8 @@
 Explication DB
-
+## Schéma 
 ![CheckPC DB Architecture](https://github.com/ematthewephec/ProjetIntegration/blob/main/photos/db.PNG)
-
+## Schéma avec cardinalité
+![CheckPC DB Architecture](https://github.com/ematthewephec/ProjetIntegration/blob/main/photos/dbcardinalit%C3%A9.PNG)
 
 ## Les tables
 
