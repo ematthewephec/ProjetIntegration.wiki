@@ -66,7 +66,7 @@ Poids = 5h
 
     description : [Lien Trello](https://trello.com/c/qIgCC3ad/23-us-6-inscription)
 
-Poids = 2h
+Poids = 4h
 
 - **US- 12** : `Connexion application`: en tant qu'utilisateur je souhaite pouvoir me connecter sur l’application pour lié le site web à l’application 
 
@@ -78,7 +78,7 @@ Poids = 1h
 
     description : [Lien Trello](https://trello.com/c/4CjkY5oc/24-us-7-connexion)
 
-Poids = 1h
+Poids = 4h
 
 
 - **US- 14** : `Réinitialisé password`: en tant qu'utilisateur je souhaite pouvoir changer mon password si je l’ai perdu ou qu’il est révéler
